@@ -459,7 +459,7 @@ kbd{font-family:var(--fm);background:rgba(255,255,255,.1);padding:1px 6px;border
 .sh-out pre{margin:0;white-space:pre-wrap;font:400 .86rem/1.5 var(--fm)}
 /* 404 */
 .nf{min-height:80vh;background:radial-gradient(120% 90% at 80% 0%,#18496a,var(--navy) 55%,var(--ink));color:var(--cream);display:flex;align-items:center;padding:120px 0 60px}
-.nf-dock{width:min(600px,100%);margin-bottom:30px}
+.nf-dock{display:block;width:min(600px,100%);margin-bottom:30px}
 .nf-w{fill:#1c6f86}.nf-d{fill:#d9b27a}.nf-p{fill:#a77a45}
 .nf h1{font-size:clamp(2.6rem,7vw,5.4rem)}
 /* intro */
