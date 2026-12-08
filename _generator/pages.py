@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 from core import *
-HERO_SLIDES=['f040','f093','f033','f060','f052','f091']
+HERO_SLIDES=['f003','f093','f033','f060','f052','f091']
 
 def home():
     svc=''.join(svc_card(s,i) for i,s in enumerate(SERVICES))
@@ -54,8 +54,8 @@ def services_hub():
         ld=[crumbs_ld([('Home','index.html'),('Services','services.html')]),{'@context':'https://schema.org','@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i+1,'url':BASE+'services/'+s['slug']+'.html','name':s['name']} for i,s in enumerate(SERVICES)]}])
 
 def service_page(s):
-    gal=[k for k,v in PH.items() if v['cat']==s['cat'] and k not in (s['hero'],)][:8]
-    if s['slug']=='rebuilds-repairs': gal=['f071','f072','f074','f010','f016','f004','f005','f056']
+    gal=[k for k,v in PH.items() if v['cat']==s['cat'] and k not in (s['hero'],s['photo'])][:8]
+    if s['slug']=='rebuilds-repairs': gal=[k for k in ['f071','f072','f074','f010','f016','f004','f005','f056','f017'] if k not in (s['hero'],s['photo'])][:8]
     gh=''.join(f'<button class="gi" data-full="{src(k)}" data-alt="{esc(PH[k]["alt"])}" aria-label="Open photo: {esc(PH[k]["alt"])}">{img(k,"","(max-width:700px) 50vw, 25vw")}</button>' for k in gal)
     incl=''.join(f'<li>{x}</li>' for x in s['incl'])
     fits=''.join(f'<li>{x}</li>' for x in s['fits'])
@@ -76,7 +76,7 @@ def service_page(s):
 </div></section>
 <section class="sec fits"><div class="wrap two">
 <div data-r>{sec_h("Sound familiar?","When to call us",light=True)}<ul class="ticks">{fits}</ul></div>
-<div class="fit-img" data-r>{img(gal[0] if gal else s["photo"],"","(max-width:900px) 100vw, 45vw")}</div></div></section>
+<div class="fit-img" data-r>{img(s["photo"],"","(max-width:900px) 100vw, 45vw")}</div></div></section>
 {seawall}
 <section class="sec"><div class="wrap">{sec_h("Walk the dock","Recent work")}<div class="mini-gal" data-gal>{gh[ gh.find("<button", 1) : ] if False else gh}</div><p class="center"><a class="btn ghost" href="gallery.html">See the full gallery {ICON["arrow"]}</a></p></div></section>
 <section class="sec mini-steps"><div class="wrap narrow">{sec_h("Piling to roof","How the job goes")}<ol class="msteps" data-r>{steps}</ol></div></section>
@@ -180,7 +180,7 @@ def contact():
     body=phero('Build sheet','Contact &amp; free estimate',f'Call {PHONE}, email us, or fill out the build sheet below. It writes the email for you.','f055',[('Home','index.html'),('Contact','contact.html')],tag='FREE ESTIMATE')+f'''
 <section class="sec contact-quick"><div class="wrap qc">
 <a class="qcard" href="tel:{TEL}">{ICON["phone"]}<span class="mono">CALL</span><b>{PHONE}</b></a>
-<a class="qcard" href="mailto:{EMAIL}">{ICON["mail"]}<span class="mono">EMAIL</span><b class="em">{EMAIL}</b></a>
+<a class="qcard" href="mailto:{EMAIL}">{ICON["mail"]}<span class="mono">EMAIL</span><b class="em">{EMAIL.replace("@","@<wbr>")}</b></a>
 <a class="qcard" href="{FB}" target="_blank" rel="noopener">{ICON["fb"]}<span class="mono">FACEBOOK</span><b>D.Will Marine</b></a>
 <a class="qcard" href="{GMAPS}" target="_blank" rel="noopener">{ICON["g"]}<span class="mono">GOOGLE</span><b>{RATING} ★ · {RCOUNT} reviews</b></a>
 </div></section>

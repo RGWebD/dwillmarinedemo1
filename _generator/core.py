@@ -131,8 +131,8 @@ def lift_prop(keys, cls='lift', label_prefix='SLIP'):
 <div class="lf-roof" aria-hidden="true"></div>
 <div class="lf-beam" aria-hidden="true"></div>
 <div class="lf-pile l" aria-hidden="true"></div><div class="lf-pile r" aria-hidden="true"></div>
-<div class="lf-cables" aria-hidden="true"><i></i><i></i></div>
-<div class="lf-cradle"><div class="lf-frame">{slides}</div><div class="lf-bunks" aria-hidden="true"></div></div>
+<div class="lf-well"><div class="lf-cables" aria-hidden="true"><i></i><i></i></div>
+<div class="lf-cradle"><div class="lf-frame">{slides}</div><div class="lf-bunks" aria-hidden="true"></div></div></div>
 <div class="lf-water" aria-hidden="true"><svg viewBox="0 0 600 60" preserveAspectRatio="none"><path class="w1" d="M0 20 Q 37.5 8 75 20 T 150 20 T 225 20 T 300 20 T 375 20 T 450 20 T 525 20 T 600 20 V60 H0Z"/><path class="w2" d="M0 30 Q 37.5 20 75 30 T 150 30 T 225 30 T 300 30 T 375 30 T 450 30 T 525 30 T 600 30 V60 H0Z"/></svg></div>
 <div class="lf-switch"><span class="sw-h mono">LIFT</span><button class="sw-up" aria-label="Previous photo (lift up)">{ICON["up"]}<span>UP</span></button><button class="sw-dn" aria-label="Next photo (lift down)">{ICON["down"]}<span>DOWN</span></button><span class="sw-led" aria-hidden="true"></span></div>
 <p class="lf-tag mono"><b class="lf-n">{label_prefix} 01</b> <span class="lf-cap" aria-live="polite">{esc(PH[keys[0]]["alt"])}</span></p>
@@ -151,7 +151,7 @@ def cta_band(title, sub, word='BUILT TO LAST'):
 <div class="cb-piles" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap cb-in" data-r><p class="kick light"><span class="screw" aria-hidden="true"></span>Set the first piling</p><h2>{title}</h2><p>{sub}</p>
 <div class="ctas"><a class="btn call xl" href="tel:{TEL}">{ic("phone")} Call {PHONE}</a><a class="btn plank xl" href="contact.html#build-sheet">Start a build sheet</a></div>
-<p class="cb-meta mono">Free estimates · <a href="mailto:{EMAIL}">{EMAIL}</a></p></div></section>'''
+<p class="cb-meta mono">Free estimates · <a href="mailto:{EMAIL}">{EMAIL.replace("@","@<wbr>")}</a></p></div></section>'''
 
 def faq_block(faqs, kick='Questions from the dock', title='What waterfront owners ask'):
     items=''.join(f'<details class="qa"><summary><span>{esc(q)}</span><i aria-hidden="true"></i></summary><div class="speak"><p>{esc(a)}</p></div></details>' for q,a in faqs)

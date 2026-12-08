@@ -4,7 +4,8 @@
 .cb-water{position:absolute;left:0;right:0;bottom:0;height:34%;pointer-events:none}
 .cb-water i{position:absolute;left:0;width:200%;height:100%;background:radial-gradient(circle at 50% 0,transparent 18px,rgba(34,167,189,.25) 19px) 0 0/60px 30px repeat-x,linear-gradient(180deg,rgba(34,167,189,.25),rgba(7,24,42,.2) 60%);top:20%;animation:wv 14s linear infinite}
 .cb-water i+i{top:40%;opacity:.6;animation-duration:20s;animation-direction:reverse}
-.cb-piles{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;padding:0 6vw;pointer-events:none}
+.cb-piles{position:absolute;inset:auto 0 0;display:flex;gap:4vw;padding:0 5vw;pointer-events:none}
+.cb-piles i:nth-child(3){margin-left:auto}
 .cb-piles i{width:clamp(18px,2.2vw,30px);height:clamp(120px,22vw,240px);border-radius:8px 8px 0 0;background:linear-gradient(90deg,#5a3d22,#b98a52 40%,#d6ab72 55%,#7a5530);opacity:.5}
 .cb-piles i:nth-child(2){height:clamp(90px,16vw,180px);opacity:.3}
 .cb-in{position:relative;max-width:760px}
