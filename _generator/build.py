@@ -53,6 +53,7 @@ def main():
     open(os.path.join(OUT,'admin.html'),'w').write(ADMIN.admin_redirect())
     shutil.copy(os.path.join(D,'src','admin.css'), os.path.join(OUT,'admin','admin.css'))
     shutil.copy(os.path.join(D,'src','admin.js'), os.path.join(OUT,'admin','admin.js'))
+    shutil.copy(os.path.join(D,'src','admin-gate.js'), os.path.join(OUT,'admin','admin-gate.js'))
     json.dump(catalog(), open(os.path.join(OUT,'photos-manifest.json'),'w'), indent=1)
     ov=os.path.join(docs,'photo-overrides.json')
     if os.path.isfile(ov): shutil.copy(ov, os.path.join(OUT,'photo-overrides.json'))
@@ -135,6 +136,14 @@ def check(files):
         for m in re.findall(r'(?:href|src)="([^"#?]+)',h):
             if m.startswith(('http','mailto','tel','sms','data','/')): continue
             if not os.path.exists(os.path.normpath(os.path.join(OUT,os.path.dirname(extra),m))): bad.append((extra,'missing',m))
+    gate=os.path.join(OUT,'admin','admin-gate.js')
+    if not os.path.isfile(gate): bad.append(('admin/admin-gate.js','missing'))
+    else:
+        g=open(gate).read()
+        if 'ecc5b3c33593e0ccd9e57a50b0c384a6a5f32401590dd5d6329b09db5950cb29' not in g: bad.append(('admin/admin-gate.js','missing digest'))
+        if "crypto.subtle.digest('SHA-256'" not in g: bad.append(('admin/admin-gate.js','missing subtle digest'))
+        if 'sha256Fallback' not in g: bad.append(('admin/admin-gate.js','missing fallback'))
+        if 'sessionStorage' not in g: bad.append(('admin/admin-gate.js','missing sessionStorage'))
     allt=' '.join(open(os.path.join(OUT,p)).read() for p in files)
     for s in SERVICE_LIST:
         if s.split(' &')[0].lower().rstrip('s') not in allt.lower(): bad.append(('site','service missing',s))

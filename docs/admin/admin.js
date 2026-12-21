@@ -596,9 +596,17 @@
     $('#publish-reset').onclick = () => publish(true);
   }
 
-  boot().catch((err) => {
-    console.error(err);
-    const host = $('#admin-sections');
-    if (host) host.innerHTML = '<p>The photo manager could not load. Refresh the page and try again.</p>';
-  });
+  let started = false;
+  function startAdmin() {
+    if (started) return;
+    started = true;
+    boot().catch((err) => {
+      console.error(err);
+      const host = $('#admin-sections');
+      if (host) host.innerHTML = '<p>The photo manager could not load. Refresh the page and try again.</p>';
+    });
+  }
+  window.DWAdminStart = startAdmin;
+  if (window.DWAdminGate && window.DWAdminGate.isUnlocked()) startAdmin();
+  else document.addEventListener('dwill-admin-unlocked', startAdmin);
 })();
