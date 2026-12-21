@@ -3,7 +3,12 @@ import os, re, shutil, sys, json
 import pages as P
 from core import PREVIEW, BASE, PH, REPO
 from data import *
-import brand
+from slots import catalog
+import admin as ADMIN
+try:
+    import brand
+except Exception:
+    brand = None
 D=os.path.dirname(os.path.abspath(__file__))
 OUT=os.path.join(D,'site-preview' if PREVIEW else 'site')
 def fix_rel(html, depth):
@@ -19,10 +24,20 @@ def fix_rel(html, depth):
 def main():
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT+'/services'); 
-    brand.build()
-    shutil.copytree(os.path.join(D,'assets','img'),OUT+'/img')
-    shutil.copytree(os.path.join(D,'assets','brand'),OUT+'/brand')
+    try:
+        if brand: brand.build()
+        else: print('brand.build skipped: brand module unavailable')
+    except Exception as e:
+        print('brand.build skipped:', e)
+    img_src=os.path.join(D,'assets','img')
+    brand_src=os.path.join(D,'assets','brand')
+    docs=os.path.join(D,'..','docs')
+    if not os.path.isdir(img_src): img_src=os.path.join(docs,'img')
+    if not os.path.isdir(brand_src): brand_src=os.path.join(docs,'brand')
+    shutil.copytree(img_src,OUT+'/img')
+    shutil.copytree(brand_src,OUT+'/brand')
     shutil.copy(os.path.join(D,'src','styles.css'),OUT); shutil.copy(os.path.join(D,'src','script.js'),OUT)
+    shutil.copy(os.path.join(D,'src','photo-store.js'),OUT); shutil.copy(os.path.join(D,'src','photo-runtime.js'),OUT)
     files={'index.html':P.home(),'services.html':P.services_hub(),'gallery.html':P.gallery(),'reviews.html':P.reviews(),'about.html':P.about(),'areas.html':P.areas(),'faq.html':P.faq_page(),'contact.html':P.contact(),'404.html':P.notfound()}
     for s in SERVICES: files[f'services/{s["slug"]}.html']=P.service_page(s)
     for path,h in files.items():
@@ -33,11 +48,22 @@ def main():
             h=re.sub(r'srcset="([^"]*)"',lambda m:'srcset="'+', '.join(root+x.strip() for x in m.group(1).split(','))+'"',h)
         else: h=fix_rel(h,depth)
         open(os.path.join(OUT,path),'w').write(h)
+    os.makedirs(OUT+'/admin', exist_ok=True)
+    open(os.path.join(OUT,'admin','index.html'),'w').write(ADMIN.admin_page())
+    open(os.path.join(OUT,'admin.html'),'w').write(ADMIN.admin_redirect())
+    shutil.copy(os.path.join(D,'src','admin.css'), os.path.join(OUT,'admin','admin.css'))
+    shutil.copy(os.path.join(D,'src','admin.js'), os.path.join(OUT,'admin','admin.js'))
+    json.dump(catalog(), open(os.path.join(OUT,'photos-manifest.json'),'w'), indent=1)
+    ov=os.path.join(docs,'photo-overrides.json')
+    if os.path.isfile(ov): shutil.copy(ov, os.path.join(OUT,'photo-overrides.json'))
+    else: open(os.path.join(OUT,'photo-overrides.json'),'w').write('{"version":1,"slots":{},"lists":{}}\n')
+    uploads=os.path.join(docs,'img','uploads')
+    if os.path.isdir(uploads): shutil.copytree(uploads, os.path.join(OUT,'img','uploads'), dirs_exist_ok=True)
     # sitemap / robots / llms
     urls=[p for p in files if p!='404.html']
     sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}{"" if u=="index.html" else u}</loc><lastmod>2026-12-08</lastmod><priority>{"1.0" if u=="index.html" else ("0.8" if u.startswith("services") else "0.6")}</priority></url>' for u in urls)+'</urlset>\n'
     open(OUT+'/sitemap.xml','w').write(sm)
-    open(OUT+'/robots.txt','w').write('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
+    open(OUT+'/robots.txt','w').write('User-agent: *\nDisallow: /\n' if PREVIEW else f'User-agent: *\nAllow: /\nDisallow: /{REPO}/admin\nDisallow: /{REPO}/admin/\nDisallow: /{REPO}/admin.html\nSitemap: {BASE}sitemap.xml\n')
     llms=f'''# {NAME}
 
 > {INTRO} {FLYER}
@@ -68,15 +94,21 @@ def main():
 ''' + ''.join(f'- Q: {q}\n  A: {a}\n' for q,a in FAQS_GENERAL)
     open(OUT+'/llms.txt','w').write(llms)
     # OG image
-    from PIL import Image, ImageDraw
-    import cairosvg, io
-    im=Image.open(os.path.join(D,'..','work','clean','f040.jpg')).convert('RGB')
-    W,Hh=1200,630; r=max(W/im.width,Hh/im.height); im=im.resize((int(im.width*r),int(im.height*r))); t=(im.height-Hh)//2; im=im.crop((0,int(t*0.7),W,int(t*0.7)+Hh))
-    ov=Image.new('RGBA',(W,Hh)); d=ImageDraw.Draw(ov)
-    for x in range(W): d.line([(x,0),(x,Hh)],fill=(11,34,54,int(235*max(0,1-x/760))))
-    im=Image.alpha_composite(im.convert('RGBA'),ov)
-    lg=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=open(OUT+'/brand/logo-h-dark.svg').read().encode(),output_width=520))).convert('RGBA')
-    im.alpha_composite(lg,(60,190)); im.convert('RGB').save(OUT+'/brand/og.jpg',quality=86)
+    og_src=os.path.join(D,'..','work','clean','f040.jpg')
+    og_fallback=os.path.join(docs,'brand','og.jpg')
+    try:
+        from PIL import Image, ImageDraw
+        import cairosvg, io
+        im=Image.open(og_src).convert('RGB')
+        W,Hh=1200,630; r=max(W/im.width,Hh/im.height); im=im.resize((int(im.width*r),int(im.height*r))); t=(im.height-Hh)//2; im=im.crop((0,int(t*0.7),W,int(t*0.7)+Hh))
+        ov=Image.new('RGBA',(W,Hh)); d=ImageDraw.Draw(ov)
+        for x in range(W): d.line([(x,0),(x,Hh)],fill=(11,34,54,int(235*max(0,1-x/760))))
+        im=Image.alpha_composite(im.convert('RGBA'),ov)
+        lg=Image.open(io.BytesIO(cairosvg.svg2png(bytestring=open(OUT+'/brand/logo-h-dark.svg').read().encode(),output_width=520))).convert('RGBA')
+        im.alpha_composite(lg,(60,190)); im.convert('RGB').save(OUT+'/brand/og.jpg',quality=86)
+    except Exception as e:
+        print('og image fallback:', e)
+        if os.path.isfile(og_fallback): shutil.copy(og_fallback, os.path.join(OUT,'brand','og.jpg'))
     if not PREVIEW: open(OUT+'/.nojekyll','w').write('')
     check(files)
     print('built',len(files),'pages ->',OUT)
@@ -97,6 +129,12 @@ def check(files):
             if m.startswith(('http','mailto','tel','sms','data','/')): continue
             if not os.path.exists(os.path.normpath(os.path.join(OUT,os.path.dirname(p),m))): bad.append((p,'missing',m))
         if re.search(r'Ranchet|7730|James|Williams|Taylor|Gary',re.sub(r'<blockquote.*?</blockquote>','',body,flags=re.S)): bad.append((p,'banned name/address'))
+    for extra in ('admin/index.html','admin.html'):
+        h=open(os.path.join(OUT,extra)).read()
+        if 'noindex' not in h: bad.append((extra,'missing noindex'))
+        for m in re.findall(r'(?:href|src)="([^"#?]+)',h):
+            if m.startswith(('http','mailto','tel','sms','data','/')): continue
+            if not os.path.exists(os.path.normpath(os.path.join(OUT,os.path.dirname(extra),m))): bad.append((extra,'missing',m))
     allt=' '.join(open(os.path.join(OUT,p)).read() for p in files)
     for s in SERVICE_LIST:
         if s.split(' &')[0].lower().rstrip('s') not in allt.lower(): bad.append(('site','service missing',s))

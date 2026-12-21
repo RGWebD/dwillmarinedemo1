@@ -9,13 +9,14 @@ D=os.path.dirname(os.path.abspath(__file__))
 PH=json.load(open(os.path.join(D,'photos.json')))
 def esc(s): return H.escape(s, quote=True)
 
-def img(k, cls='', sizes='(max-width:900px) 100vw, 50vw', eager=False, alt=None, extra=''):
+def img(k, cls='', sizes='(max-width:900px) 100vw, 50vw', eager=False, alt=None, extra='', slot=None):
     p=PH[k]; a=esc(alt if alt is not None else p['alt'])
     srcs=', '.join(f'img/{k}-{s}.webp {tw}w' for s,tw in zip(p['sizes'],p['tw']))
     big=p['sizes'][-1]; w=p['tw'][-1]; h=round(p['h']*w/p['w'])
     ld='fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
     c=f' class="{cls}"' if cls else ''
-    return f'<img{c} src="img/{k}-{big}.webp" srcset="{srcs}" sizes="{sizes}" width="{w}" height="{h}" alt="{a}" {ld}{extra}>'
+    sl=f' data-photo-slot="{esc(slot)}" data-photo-key="{esc(k)}"' if slot else f' data-photo-key="{esc(k)}"'
+    return f'<img{c} src="img/{k}-{big}.webp" srcset="{srcs}" sizes="{sizes}" width="{w}" height="{h}" alt="{a}" {ld}{sl}{extra}>'
 def src(k,s=1600):
     p=PH[k]; s=s if s in p['sizes'] else p['sizes'][-1]; return f'img/{k}-{s}.webp'
 
@@ -120,30 +121,30 @@ def page(path, title, desc, body, cur='', ld=None, og=None, speak=True, home=Fal
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">{lds}{sp}</head>
-<body class="{"home" if home else "inner"}">{header(cur)}<main id="main">{body}</main>{footer()}<script src="script.js" defer></script></body></html>'''
+<body class="{"home" if home else "inner"}">{header(cur)}<main id="main">{body}</main>{footer()}<script src="photo-store.js" defer></script><script src="photo-runtime.js" defer></script><script src="script.js" defer></script></body></html>'''
 
 # ---------------- themed components ----------------
-def lift_prop(keys, cls='lift', label_prefix='SLIP'):
+def lift_prop(keys, cls='lift', label_prefix='SLIP', list_id='home.hero'):
     slides=''
     for i,k in enumerate(keys):
-        slides+=f'<figure class="lf-slide{" on" if i==0 else ""}" data-label="{esc(PH[k]["alt"])}">{img(k,"", "(max-width:900px) 80vw, 420px", eager=(i==0))}</figure>'
+        slides+=f'<figure class="lf-slide{" on" if i==0 else ""}" data-photo-item="{esc(list_id)}.{i}" data-label="{esc(PH[k]["alt"])}">{img(k,"", "(max-width:900px) 80vw, 420px", eager=(i==0), slot=f"{list_id}.{i}")}</figure>'
     return f'''<div class="{cls}" role="region" aria-roledescription="carousel" aria-label="Recent D.Will Marine builds">
 <div class="lf-roof" aria-hidden="true"></div>
 <div class="lf-beam" aria-hidden="true"></div>
 <div class="lf-pile l" aria-hidden="true"></div><div class="lf-pile r" aria-hidden="true"></div>
 <div class="lf-well"><div class="lf-cables" aria-hidden="true"><i></i><i></i></div>
-<div class="lf-cradle"><div class="lf-frame">{slides}</div><div class="lf-bunks" aria-hidden="true"></div></div></div>
+<div class="lf-cradle"><div class="lf-frame" data-photo-list="{esc(list_id)}">{slides}</div><div class="lf-bunks" aria-hidden="true"></div></div></div>
 <div class="lf-water" aria-hidden="true"><svg viewBox="0 0 600 60" preserveAspectRatio="none"><path class="w1" d="M0 20 Q 37.5 8 75 20 T 150 20 T 225 20 T 300 20 T 375 20 T 450 20 T 525 20 T 600 20 V60 H0Z"/><path class="w2" d="M0 30 Q 37.5 20 75 30 T 150 30 T 225 30 T 300 30 T 375 30 T 450 30 T 525 30 T 600 30 V60 H0Z"/></svg></div>
 <div class="lf-switch"><span class="sw-h mono">LIFT</span><button class="sw-up" aria-label="Previous photo (lift up)">{ICON["up"]}<span>UP</span></button><button class="sw-dn" aria-label="Next photo (lift down)">{ICON["down"]}<span>DOWN</span></button><span class="sw-led" aria-hidden="true"></span></div>
-<p class="lf-tag mono"><b class="lf-n">{label_prefix} 01</b> <span class="lf-cap" aria-live="polite">{esc(PH[keys[0]]["alt"])}</span></p>
+<p class="lf-tag mono"><b class="lf-n">{label_prefix} 01</b></p>
 </div>'''
 
-def phero(kick, title, lead, k, crumb_items, h1sr=None, tag='SLIP'):
+def phero(kick, title, lead, k, crumb_items, h1sr=None, tag='SLIP', slot=None):
     sr=f'<span class="sr">{esc(h1sr)}</span>' if h1sr else ''
     return f'''<section class="phero"><div class="ph-bg" aria-hidden="true"><canvas class="lake" data-lake></canvas></div><div class="wrap ph-in">
 <div class="ph-tx">{crumbs(crumb_items)}<p class="kick light"><span class="screw" aria-hidden="true"></span>{kick}</p><h1>{title}{sr}</h1><p class="lead speak">{lead}</p>
 <div class="ctas"><a class="btn call" href="tel:{TEL}">{ic("phone")} Call {PHONE}</a><a class="btn plank" href="contact.html#build-sheet">Free estimate</a></div></div>
-<div class="ph-prop"><div class="slipframe"><div class="sf-roof" aria-hidden="true"></div><div class="sf-pile l" aria-hidden="true"></div><div class="sf-pile r" aria-hidden="true"></div>{img(k,"sf-img","(max-width:900px) 90vw, 460px",eager=True)}<p class="sf-tag mono">{tag}</p></div></div>
+<div class="ph-prop"><div class="slipframe"><div class="sf-roof" aria-hidden="true"></div><div class="sf-pile l" aria-hidden="true"></div><div class="sf-pile r" aria-hidden="true"></div>{img(k,"sf-img","(max-width:900px) 90vw, 460px",eager=True, slot=slot)}<p class="sf-tag mono">{tag}</p></div></div>
 </div></section>'''
 
 def cta_band(title, sub, word='BUILT TO LAST'):
@@ -162,8 +163,8 @@ def plank_review(r, i=0):
     stars='<span class="stars" aria-label="5 out of 5 stars">★★★★★</span>' if r['src']=='Google review' else ''
     return f'''<figure class="plank-rv" style="--i:{i}"><span class="scr a" aria-hidden="true"></span><span class="scr b" aria-hidden="true"></span><blockquote class="rq">{t}</blockquote><figcaption><span class="sig">{esc(r["name"])}</span><span class="src mono">{r["src"]} {stars}</span></figcaption></figure>'''
 
-def svc_card(s, i=0):
-    return f'''<a class="slip-card" href="services/{s["slug"]}.html" style="--i:{i}" data-r><span class="sc-cap mono" aria-hidden="true">SLIP {s["n"]}</span><div class="sc-img">{img(s["photo"],"","(max-width:700px) 100vw, 33vw")}</div><div class="sc-tx"><span class="sc-ic">{ICON[s["icon"]]}</span><h3>{s["name"]}</h3><p>{s["tag"]}</p><span class="more">See the work {ICON["arrow"]}</span></div></a>'''
+def svc_card(s, i=0, slot=None):
+    return f'''<a class="slip-card" href="services/{s["slug"]}.html" style="--i:{i}" data-r><span class="sc-cap mono" aria-hidden="true">SLIP {s["n"]}</span><div class="sc-img">{img(s["photo"],"","(max-width:700px) 100vw, 33vw", slot=slot)}</div><div class="sc-tx"><span class="sc-ic">{ICON[s["icon"]]}</span><h3>{s["name"]}</h3><p>{s["tag"]}</p><span class="more">See the work {ICON["arrow"]}</span></div></a>'''
 
 def gauge():
     rows=[('5.0','Google rating','rating',100),(str(RCOUNT),'Google reviews','reviews',86),('7','Services on the water','services',70),('$0','Estimate visit','free',55)]
