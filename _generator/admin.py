@@ -3,6 +3,7 @@ from core import NAME, BASE
 
 def admin_page():
     logo = '<img src="../brand/logo-h-dark.svg" alt="D.Will Marine LLC" width="220" height="86">'
+    lock_logo = '<img src="../brand/logo-h-light.svg" alt="D.Will Marine LLC" width="220" height="86">'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Photo manager | {NAME}</title>
 <meta name="robots" content="noindex, nofollow">
@@ -14,9 +15,28 @@ def admin_page():
 <link rel="stylesheet" href="admin.css">
 <script>
 if (/\\/admin$/.test(location.pathname)) location.replace(location.pathname + '/' + location.search + location.hash);
+try {{ if (sessionStorage.getItem('dwill-admin-unlocked') === '1') document.documentElement.classList.add('admin-unlocked'); }} catch (e) {{}}
 </script>
 </head>
-<body class="admin">
+<body class="admin admin-locked">
+<div class="admin-lock" id="admin-lock">
+<div class="admin-lock-card">
+{lock_logo}
+<p class="admin-kicker">D.Will Marine client portal</p>
+<h1>Photo manager</h1>
+<p class="admin-lock-lead">Enter the admin password to view and edit website photos.</p>
+<form id="admin-lock-form" class="admin-lock-form" autocomplete="on">
+<label class="admin-lock-label" for="admin-password">Password</label>
+<div class="admin-lock-row">
+<input id="admin-password" name="password" type="password" autocomplete="current-password" autofocus spellcheck="false">
+<button class="btn ghost" type="button" id="admin-password-toggle" aria-pressed="false" aria-controls="admin-password">Show</button>
+</div>
+<p class="admin-lock-error" id="admin-lock-error" role="alert" hidden></p>
+<button class="btn call admin-lock-submit" type="submit" id="admin-unlock">Unlock Admin</button>
+</form>
+<p class="admin-lock-back"><a href="../index.html">Back to the main site</a></p>
+</div></div>
+<div id="admin-app" hidden>
 <header class="admin-top"><div class="admin-top-in admin-brand">{logo}<div>
 <p class="admin-kicker">D.Will Marine client portal</p>
 <h1>Photo manager</h1>
@@ -29,6 +49,7 @@ if (/\\/admin$/.test(location.pathname)) location.replace(location.pathname + '/
 <button class="btn ghost" type="button" id="import-btn">Import Backup (JSON)</button>
 <input id="import-file" type="file" accept="application/json" hidden>
 <button class="btn ghost" type="button" id="publish-btn">Publish Permanently to GitHub</button>
+<button class="btn ghost" type="button" id="admin-lock-btn">Lock</button>
 </div></div>
 <nav class="admin-jump" id="admin-jump" aria-label="Photo sections"></nav>
 <main class="admin-main" id="admin-sections"><p>Loading photos…</p></main>
@@ -44,7 +65,9 @@ if (/\\/admin$/.test(location.pathname)) location.replace(location.pathname + '/
 <button class="btn ghost" type="button" id="publish-reset">Publish reset to default photos</button>
 <button class="btn ghost" type="button" id="publish-close">Close</button>
 </div></div></div>
+</div>
 <script src="../photo-store.js"></script>
+<script src="admin-gate.js"></script>
 <script src="admin.js"></script>
 </body></html>'''
 

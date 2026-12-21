@@ -1,8 +1,29 @@
 :root{--navy:#0b2236;--ink:#07182a;--gold:#e8a838;--orange:#f26b1d;--cream:#f7f1e6;--sand:#efe4cf;--txt:#1c2b38;--mut:#5d6b78;--fd:'Anton',Impact,sans-serif;--fb:'Figtree',system-ui,sans-serif;--fm:'DM Mono',ui-monospace,Menlo,monospace}
 *,*::before,*::after{box-sizing:border-box}
-html,body{margin:0;background:var(--cream);color:var(--txt);font:400 1.05rem/1.55 var(--fb)}
+html,body{margin:0;background:var(--cream);color:var(--txt);font:400 1.05rem/1.55 var(--fb);overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
+[hidden]{display:none!important}
+.admin-lock{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px 16px;background:
+radial-gradient(1200px 480px at 50% -10%,rgba(232,168,56,.18),transparent 55%),
+linear-gradient(180deg,#0b2236,#07182a);color:var(--cream)}
+.admin-lock-card{width:min(440px,100%);background:var(--cream);color:var(--txt);border-radius:18px;padding:28px 24px 22px;box-shadow:0 28px 60px -28px rgba(0,0,0,.7);display:grid;gap:10px}
+.admin-lock-card img{height:52px;width:auto;max-width:100%}
+.admin-lock-card h1{margin:0;font:400 clamp(2rem,7vw,2.8rem)/.95 var(--fd);text-transform:uppercase;color:var(--navy)}
+.admin-lock-lead{margin:0;color:var(--mut)}
+.admin-lock-form{display:grid;gap:10px;margin-top:8px}
+.admin-lock-label{font-weight:800;color:var(--navy);font-size:.9rem}
+.admin-lock-row{display:flex;gap:8px;align-items:stretch;min-width:0}
+.admin-lock-row input{flex:1 1 auto;min-width:0;width:100%;min-height:48px;border:1px solid #c9d3db;border-radius:8px;padding:10px 12px;font:500 1rem var(--fb);background:#fff}
+.admin-lock-row .btn{flex:0 0 auto;min-width:76px}
+.admin-lock-error{margin:0;padding:10px 12px;border-radius:8px;background:#fde8dc;color:#9a3412;font-weight:700}
+.admin-lock-submit{width:100%}
+.admin-lock-back{margin:6px 0 0;text-align:center}
+.admin-lock-back a{font-weight:700;color:var(--navy)}
+html.admin-unlocked .admin-lock,body:not(.admin-locked) .admin-lock{display:none!important}
+body.admin-locked #admin-app{display:none!important}
+html.admin-unlocked body.admin-locked #admin-app{display:block!important}
+html.admin-unlocked body.admin-locked #admin-app[hidden]{display:block!important}
 .admin-top{background:linear-gradient(180deg,#0b2236,#07182a);color:var(--cream);padding:22px 0 18px}
 .admin-top-in,.admin-bar-in,.admin-main,.admin-jump{width:min(1180px,100% - 32px);margin-inline:auto}
 .admin-brand{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
@@ -52,4 +73,8 @@ a{color:inherit}
   .admin-top{padding-top:16px}
   .ph-grid{grid-template-columns:1fr}
   .admin-bar-in .btn{flex:1 1 140px}
+  .admin-lock{padding:16px 12px;align-items:flex-start}
+  .admin-lock-card{padding:22px 16px 18px;margin-top:12px}
+  .admin-lock-row{flex-wrap:wrap}
+  .admin-lock-row .btn{flex:1 1 100%}
 }
