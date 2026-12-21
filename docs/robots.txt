@@ -1,3 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /dwillmarinedemo1/admin
+Disallow: /dwillmarinedemo1/admin/
+Disallow: /dwillmarinedemo1/admin.html
 Sitemap: https://rgwebd.github.io/dwillmarinedemo1/sitemap.xml

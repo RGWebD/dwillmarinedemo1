@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 from core import *
-HERO_SLIDES=['f003','f093','f033','f060','f052','f091']
+from slots import HERO_SLIDES, HOME_TEASERS, AREA_PHOTOS, PAGE_HEROES, gallery_keys, service_recent
 
 def home():
-    svc=''.join(svc_card(s,i) for i,s in enumerate(SERVICES))
+    svc=''.join(svc_card(s,i, slot=f'home.service.{s["slug"]}') for i,s in enumerate(SERVICES))
     why=[('piling','Built to last','Pilings, stringers and framing done right, so the dock you build now is still solid years from now.'),
          ('level','Precise work','Square, level and clean, down to how the roof meets the rafters and the boards meet the bulkhead.'),
          ('clock','Early starts, straight through','Crews start early in the morning and keep at it until the job is done.'),
@@ -11,8 +11,8 @@ def home():
     whyh=''.join(f'<div class="board" style="--i:{i}" data-r><span class="scr a" aria-hidden="true"></span><span class="scr b" aria-hidden="true"></span><span class="bd-ic">{ICON[k]}</span><h3>{t}</h3><p>{d}</p></div>' for i,(k,t,d) in enumerate(why))
     revs=''.join(plank_review(RV[k],i) for i,k in enumerate(['walter','ben','john','matt']))
     marq=' · '.join(['Docks','Covered slips','Boat lifts','Bulkheads','Seawalls','Boathouses','Decks','Boardwalks','Custom builds','Rebuilds','Tear-outs'])
-    teasers=[('gallery.html','f092','Walk the dock',f'{len(PH)} real photos of finished builds and work in progress.'),('areas.html','f043','Home waters','Keystone Heights lake country and North Florida waterways.'),('about.html','p01','Family owned','Who we are and how we build.')]
-    tz=''.join(f'<a class="teaser" href="{h}" data-r style="--i:{i}"><div class="tz-img">{img(k,"","(max-width:700px) 100vw, 33vw")}</div><div class="tz-tx"><h3>{t}</h3><p>{d}</p><span class="more">Open {ICON["arrow"]}</span></div></a>' for i,(h,k,t,d) in enumerate(teasers))
+    teasers=[('gallery.html','f092','Walk the dock',f'{len(PH)} real photos of finished builds and work in progress.','gallery'),('areas.html','f043','Home waters','Keystone Heights lake country and North Florida waterways.','areas'),('about.html','p01','Family owned','Who we are and how we build.','about')]
+    tz=''.join(f'<a class="teaser" href="{h}" data-r style="--i:{i}"><div class="tz-img">{img(k,"","(max-width:700px) 100vw, 33vw", slot=f"home.teaser.{tid}")}</div><div class="tz-tx"><h3>{t}</h3><p>{d}</p><span class="more">Open {ICON["arrow"]}</span></div></a>' for i,(h,k,t,d,tid) in enumerate(teasers))
     steps=''.join(f'<li class="bs" data-step="{i+1}"><span class="bs-n mono">{n}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for i,(n,t,d) in enumerate(STEPS))
     body=f'''
 <div class="intro" hidden aria-hidden="true"><div class="in-water"></div><div class="in-piles"><i></i><i></i><i></i></div><div class="in-ripples"><i></i><i></i><i></i></div><div class="in-board">{mark_inline("intro",True)}</div><button class="in-skip mono">Skip ▸</button></div>
@@ -41,11 +41,11 @@ def home():
         f'D.Will Marine LLC builds custom docks, boathouses, boat lifts and bulkheads in Keystone Heights and across North Florida. Free estimates: {PHONE}.',body,'index.html',ld=[jsonld_faq(faqs)],home=True)
 
 def services_hub():
-    cards=''.join(svc_card(s,i) for i,s in enumerate(SERVICES))
+    cards=''.join(svc_card(s,i, slot=f'services.card.{s["slug"]}') for i,s in enumerate(SERVICES))
     rows=''.join(f'<li><a href="services/{s["slug"]}.html"><span class="mono">SLIP {s["n"]}</span><b>{s["name"]}</b><span>{s["tag"]}</span></a></li>' for s in SERVICES)
     match=[('Cracks, leaning or washouts along the shore','bulkheads-seawalls'),('A boat that sits in the water','boat-lifts'),('No dock yet, or no shade over the boat','docks-boathouses'),('Woods, swamp or lily pads between you and the water','walkways-boardwalks'),('Soft boards or an old dock past its prime','rebuilds-repairs')]
     mt=''.join(f'<a class="match" href="services/{s}.html"><span>{t}</span><b>{SV[s]["short"]} {ICON["arrow"]}</b></a>' for t,s in match)
-    body=phero('All services','Docks, lifts &amp; bulkheads, built to last','From the first piling to the metal roof, here is everything D.Will Marine builds on North Florida waterways.','f095',[('Home','index.html'),('Services','services.html')],tag='ALL SLIPS')+f'''
+    body=phero('All services','Docks, lifts &amp; bulkheads, built to last','From the first piling to the metal roof, here is everything D.Will Marine builds on North Florida waterways.','f095',[('Home','index.html'),('Services','services.html')],tag='ALL SLIPS', slot='services.hero')+f'''
 <section class="sec"><div class="wrap">{sec_h("Pick your slip","Five kinds of work, one crew")}<div class="slips">{cards}</div></div></section>
 <section class="sec match-sec"><div class="wrap narrow">{sec_h("Match the problem","Not sure what you need?",light=True)}<div class="matches" data-r>{mt}</div></div></section>
 <section class="sec"><div class="wrap narrow">{sec_h("The full list","What we do on the water")}<ul class="svc-list" data-r>{rows}</ul><p class="speak small-note">We also take on custom builds. If it is on the water, call us at {PHONE}.</p></div></section>
@@ -54,9 +54,8 @@ def services_hub():
         ld=[crumbs_ld([('Home','index.html'),('Services','services.html')]),{'@context':'https://schema.org','@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i+1,'url':BASE+'services/'+s['slug']+'.html','name':s['name']} for i,s in enumerate(SERVICES)]}])
 
 def service_page(s):
-    gal=[k for k,v in PH.items() if v['cat']==s['cat'] and k not in (s['hero'],s['photo'])][:8]
-    if s['slug']=='rebuilds-repairs': gal=[k for k in ['f071','f072','f074','f010','f016','f004','f005','f056','f017'] if k not in (s['hero'],s['photo'])][:8]
-    gh=''.join(f'<button class="gi" data-full="{src(k)}" data-alt="{esc(PH[k]["alt"])}" aria-label="Open photo: {esc(PH[k]["alt"])}">{img(k,"","(max-width:700px) 50vw, 25vw")}</button>' for k in gal)
+    gal=service_recent(s)
+    gh=''.join(f'<button class="gi" data-photo-item="service.{s["slug"]}.recent.{i}" data-full="{src(k)}" data-alt="{esc(PH[k]["alt"])}" aria-label="Open photo: {esc(PH[k]["alt"])}">{img(k,"","(max-width:700px) 50vw, 25vw", slot=f"service.{s["slug"]}.recent.{i}")}</button>' for i,k in enumerate(gal))
     incl=''.join(f'<li>{x}</li>' for x in s['incl'])
     fits=''.join(f'<li>{x}</li>' for x in s['fits'])
     body_p=''.join(f'<p>{x}</p>' for x in s['body'])
@@ -69,16 +68,16 @@ def service_page(s):
 <div class="swc" data-r><label><input type="checkbox" data-sw> Cracks or leaning in the existing wall</label><label><input type="checkbox" data-sw> Soil or lawn disappearing near the water</label><label><input type="checkbox" data-sw> Water pooling in your yard after rain</label>
 <p class="sw-out" aria-live="polite">Check any you are seeing.</p><a class="btn call" href="tel:{TEL}">{ic("phone")} Talk to D.Will Marine</a></div></div></section>'''
     crumb=[('Home','index.html'),('Services','services.html'),(s['name'],f'services/{s["slug"]}.html')]
-    body=phero(f'SLIP {s["n"]} · {s["short"]}',s['name'],s['lead'],s['hero'],crumb,h1sr=f' in Keystone Heights and North Florida',tag=f'SLIP {s["n"]}')+f'''
+    body=phero(f'SLIP {s["n"]} · {s["short"]}',s['name'],s['lead'],s['hero'],crumb,h1sr=f' in Keystone Heights and North Florida',tag=f'SLIP {s["n"]}', slot=f'service.{s["slug"]}.hero')+f'''
 <section class="sec"><div class="wrap two">
 <div class="prose speak" data-r>{sec_h("How we build it","What goes into it")}{body_p}</div>
 <aside class="spec" data-r><p class="spec-h mono">BUILD SHEET · SLIP {s["n"]}</p><h3>What is included</h3><ul class="checks">{incl}</ul><a class="btn plank" href="contact.html?type={s["slug"]}#build-sheet">Add to my build sheet</a></aside>
 </div></section>
 <section class="sec fits"><div class="wrap two">
 <div data-r>{sec_h("Sound familiar?","When to call us",light=True)}<ul class="ticks">{fits}</ul></div>
-<div class="fit-img" data-r>{img(s["photo"],"","(max-width:900px) 100vw, 45vw")}</div></div></section>
+<div class="fit-img" data-r>{img(s["photo"],"","(max-width:900px) 100vw, 45vw", slot=f'service.{s["slug"]}.feature')}</div></div></section>
 {seawall}
-<section class="sec"><div class="wrap">{sec_h("Walk the dock","Recent work")}<div class="mini-gal" data-gal>{gh[ gh.find("<button", 1) : ] if False else gh}</div><p class="center"><a class="btn ghost" href="gallery.html">See the full gallery {ICON["arrow"]}</a></p></div></section>
+<section class="sec"><div class="wrap">{sec_h("Walk the dock","Recent work")}<div class="mini-gal" data-gal data-photo-list="service.{s["slug"]}.recent">{gh}</div><p class="center"><a class="btn ghost" href="gallery.html">See the full gallery {ICON["arrow"]}</a></p></div></section>
 <section class="sec mini-steps"><div class="wrap narrow">{sec_h("Piling to roof","How the job goes")}<ol class="msteps" data-r>{steps}</ol></div></section>
 {f'<section class="sec revs"><div class="wrap">{sec_h("Carved in the planks","From customers")}<div class="planks">{revs}</div></div></section>' if revs else ''}
 {faq_block(s["faqs"],title=f'{s["short"].capitalize()}: common questions')}
@@ -89,18 +88,17 @@ def service_page(s):
 
 def gallery():
     chips=''.join(f'<button class="chip{" on" if i==0 else ""}" data-f="{k}" aria-pressed="{"true" if i==0 else "false"}">{t} <span class="mono">{len(PH) if k=="all" else sum(1 for v in PH.values() if v["cat"]==k)}</span></button>' for i,(k,t) in enumerate(CATS))
-    order=[c for c,_ in CATS[1:]]
-    keys=sorted(PH, key=lambda k:(order.index(PH[k]['cat']), k))
-    items=''.join(f'<button class="gi g-{PH[k]["cat"]}" data-c="{PH[k]["cat"]}" data-full="{src(k)}" data-alt="{esc(PH[k]["alt"])}" aria-label="Open photo: {esc(PH[k]["alt"])}">{img(k,"","(max-width:600px) 50vw, (max-width:1100px) 33vw, 25vw")}</button>' for k in keys)
-    body=phero('Walk the dock','Gallery: real D.Will Marine builds',f'{len(PH)} photos straight from the job site: covered docks, boathouses, boat lifts, boardwalks, bulkheads and work in progress.','f033',[('Home','index.html'),('Gallery','gallery.html')],tag=f'{len(PH)} PHOTOS')+f'''
-<section class="sec gal-sec"><div class="wrap"><div class="chips" role="group" aria-label="Filter photos">{chips}</div><p class="gal-count mono" aria-live="polite">Showing {len(PH)} photos</p><div class="gallery" data-gal>{items}</div></div></section>
+    keys=gallery_keys()
+    items=''.join(f'<button class="gi g-{PH[k]["cat"]}" data-photo-item="gallery.item.{k}" data-c="{PH[k]["cat"]}" data-full="{src(k)}" data-alt="{esc(PH[k]["alt"])}" aria-label="Open photo: {esc(PH[k]["alt"])}">{img(k,"","(max-width:600px) 50vw, (max-width:1100px) 33vw, 25vw", slot=f"gallery.item.{k}")}</button>' for k in keys)
+    body=phero('Walk the dock','Gallery: real D.Will Marine builds',f'{len(PH)} photos straight from the job site: covered docks, boathouses, boat lifts, boardwalks, bulkheads and work in progress.','f033',[('Home','index.html'),('Gallery','gallery.html')],tag=f'{len(PH)} PHOTOS', slot='gallery.hero')+f'''
+<section class="sec gal-sec"><div class="wrap"><div class="chips" role="group" aria-label="Filter photos">{chips}</div><p class="gal-count mono" aria-live="polite">Showing {len(PH)} photos</p><div class="gallery" data-gal data-photo-list="gallery">{items}</div></div></section>
 {cta_band("See something you like?","Point us at the photo and we will talk through building it on your shoreline.")}'''
     ld=[crumbs_ld([('Home','index.html'),('Gallery','gallery.html')]),{'@context':'https://schema.org','@type':'ImageGallery','name':'D.Will Marine project gallery','image':[{'@type':'ImageObject','contentUrl':BASE+src(k),'description':PH[k]['alt']} for k in keys[:40]]}]
     return page('gallery.html','Dock & Boathouse Photo Gallery | D.Will Marine LLC',f'{len(PH)} photos of covered docks, boathouses, boat lifts, boardwalks and bulkheads built by D.Will Marine in North Florida.',body,'gallery.html',ld=ld)
 
 def reviews():
     rv=''.join(plank_review(r,i) for i,r in enumerate(REVIEWS))
-    body=phero('Carved in the planks','Reviews',f'{RATING} stars from {RCOUNT} Google reviews. Here is what our customers say, word for word.','f092',[('Home','index.html'),('Reviews','reviews.html')],tag=f'{RATING} ★')+f'''
+    body=phero('Carved in the planks','Reviews',f'{RATING} stars from {RCOUNT} Google reviews. Here is what our customers say, word for word.','f092',[('Home','index.html'),('Reviews','reviews.html')],tag=f'{RATING} ★', slot='reviews.hero')+f'''
 <section class="sec"><div class="wrap"><div class="rv-sum" data-r><div class="rs-big"><span class="rs-v">{RATING}</span><span class="stars big" aria-label="5 out of 5 stars">★★★★★</span><span class="mono">{RCOUNT} Google reviews</span></div>
 <div class="rs-tags"><p class="mono">What reviewers mention</p><span>Dock construction</span><span>Bulkhead replacement</span><span>Fair pricing</span><span>Workmanship</span></div>
 <div class="rs-cta"><a class="btn plank" href="{GMAPS}" target="_blank" rel="noopener">See us on Google {ICON["arrow"]}</a><a class="btn ghost" href="{FB}" target="_blank" rel="noopener">{ic("fb")} Facebook</a></div></div>
@@ -109,7 +107,7 @@ def reviews():
     return page('reviews.html',f'Reviews | {RATING} Stars on Google | D.Will Marine LLC',f'D.Will Marine LLC is rated {RATING} stars from {RCOUNT} Google reviews for docks, boat lifts and bulkheads in North Florida.',body,'reviews.html',ld=[crumbs_ld([('Home','index.html'),('Reviews','reviews.html')])],home=True)
 
 def about():
-    body=phero('Family owned','About D.Will Marine',f'{INTRO} We are a family-owned company building for North Florida waterways.','p01',[('Home','index.html'),('About','about.html')],tag='SINCE DAY ONE: BUILT TO LAST')+f'''
+    body=phero('Family owned','About D.Will Marine',f'{INTRO} We are a family-owned company building for North Florida waterways.','p01',[('Home','index.html'),('About','about.html')],tag='SINCE DAY ONE: BUILT TO LAST', slot='about.hero')+f'''
 <section class="sec"><div class="wrap two">
 <div class="prose speak" data-r>{sec_h("Who we are","A crew that lives on the water")}
 <p>D.Will Marine LLC is a family-owned marine construction company based in Keystone Heights, Florida. We build custom docks, covered boat slips and boathouses, boat lifts, bulkheads, boardwalks and decks, and we rebuild the ones that have seen better days.</p>
@@ -124,16 +122,15 @@ def about():
 
 def areas():
     secs=''
-    photos={'clay':'f063','bradford':'p01','alachua':'f051','putnam':'f035'}
-    photos['bradford']='f045'
+    photos=AREA_PHOTOS
     for i,a in enumerate(AREAS):
         pts=''.join(f'<li>{p}</li>' for p in a['pts'])
-        secs+=f'''<article class="area" id="{a["id"]}" data-r><div class="ar-img">{img(photos[a["id"]],"","(max-width:900px) 100vw, 40vw")}</div><div class="ar-tx"><p class="kick"><span class="screw" aria-hidden="true"></span>Home waters {i+1:02d}</p><h2>{a["name"]}</h2><p class="speak">{a["lead"]}</p><ul class="ticks dark">{pts}</ul><a class="btn plank sm" href="contact.html#build-sheet">Free estimate in {a["name"].split(" &")[0].split(",")[0]}</a></div></article>'''
+        secs+=f'''<article class="area" id="{a["id"]}" data-r><div class="ar-img">{img(photos[a["id"]],"","(max-width:900px) 100vw, 40vw", slot=f"areas.{a['id']}")}</div><div class="ar-tx"><p class="kick"><span class="screw" aria-hidden="true"></span>Home waters {i+1:02d}</p><h2>{a["name"]}</h2><p class="speak">{a["lead"]}</p><ul class="ticks dark">{pts}</ul><a class="btn plank sm" href="contact.html#build-sheet">Free estimate in {a["name"].split(" &")[0].split(",")[0]}</a></div></article>'''
     faqs=[('Do you build docks in Keystone Heights?',f'Yes. Keystone Heights is our home base. Call {PHONE} for a free estimate.'),
           ('Which counties do you serve?','We build across Clay, Bradford, Alachua and Putnam counties in North Florida.'),
           ('Do you work outside those counties?',f'Call us at {PHONE} and tell us where your waterfront is. We build on North Florida waterways and will let you know.')]
     mapsvg=area_map()
-    body=phero('Home waters','Service area: North Florida lake country','Based in Keystone Heights, we build docks, lifts and bulkheads on the lakes, rivers and shorelines of Clay, Bradford, Alachua and Putnam counties.','f043',[('Home','index.html'),('Service area','areas.html')],tag='HOME WATERS')+f'''
+    body=phero('Home waters','Service area: North Florida lake country','Based in Keystone Heights, we build docks, lifts and bulkheads on the lakes, rivers and shorelines of Clay, Bradford, Alachua and Putnam counties.','f043',[('Home','index.html'),('Service area','areas.html')],tag='HOME WATERS', slot='areas.hero')+f'''
 <section class="sec"><div class="wrap two map-two"><div data-r>{sec_h("Where we build","Four counties, one crew")}<p class="speak">Our crew works out of Keystone Heights, right in the middle of the lake country where Clay, Bradford, Alachua and Putnam counties meet. That puts the lakes around Keystone Heights, Starke, Hampton and Waldo within easy reach.</p>
 <ul class="county-chips">{"".join(f'<li><a href="#{a["id"]}">{a["name"]}</a></li>' for a in AREAS)}</ul></div><figure class="amap" data-r>{mapsvg}<figcaption class="mono">Stylized map, approximate positions, not to scale</figcaption></figure></div></section>
 <section class="sec areas-list"><div class="wrap">{secs}</div></section>
@@ -167,7 +164,7 @@ def faq_page():
     for i,(g,fs) in enumerate(groups):
         items=''.join(f'<details class="qa"><summary><span>{esc(q)}</span><i aria-hidden="true"></i></summary><div class="speak"><p>{esc(a)}</p></div></details>' for q,a in fs)
         sec+=f'<div class="fq-g" id="fq-{i}"><h2>{g}</h2><div class="qas">{items}</div></div>'
-    body=phero('Questions from the dock','Frequently asked questions','Straight answers about docks, boat lifts, bulkheads, estimates and where we build.','f072',[('Home','index.html'),('FAQ','faq.html')],tag='FAQ')+f'''
+    body=phero('Questions from the dock','Frequently asked questions','Straight answers about docks, boat lifts, bulkheads, estimates and where we build.','f072',[('Home','index.html'),('FAQ','faq.html')],tag='FAQ', slot='faq.hero')+f'''
 <section class="sec"><div class="wrap narrow"><nav class="fq-jump mono" aria-label="FAQ sections">{jump}</nav>{sec}</div></section>
 {cta_band("Still have a question?","Call us. We are happy to talk docks.")}'''
     return page('faq.html','Dock, Boat Lift & Bulkhead FAQ | D.Will Marine LLC','Answers about custom docks, boat lifts, bulkheads, seawalls, rebuilds, free estimates and the D.Will Marine service area in North Florida.',body,'',ld=[crumbs_ld([('Home','index.html'),('FAQ','faq.html')]),jsonld_faq(allf)])
@@ -177,7 +174,7 @@ def contact():
     tch=''.join(f'<label class="rad"><input type="radio" name="type" value="{v}"{" checked" if i==0 else ""}><span>{t}</span></label>' for i,(v,t) in enumerate(types))
     parts=[('walk','Walkway out to the water'),('roof','Covered slip with metal roof'),('lift','Boat lift'),('upper','Upper deck and stairs'),('room','Enclosed or screened room'),('pav','Gazebo or pavilion'),('bulk','Bulkhead at the shoreline'),('nonwood','Non-wood walking surface')]
     pch=''.join(f'<label class="tog"><input type="checkbox" name="part" value="{v}" data-part="{v}"><span>{t}</span></label>' for v,t in parts)
-    body=phero('Build sheet','Contact &amp; free estimate',f'Call {PHONE}, email us, or fill out the build sheet below. It writes the email for you.','f055',[('Home','index.html'),('Contact','contact.html')],tag='FREE ESTIMATE')+f'''
+    body=phero('Build sheet','Contact &amp; free estimate',f'Call {PHONE}, email us, or fill out the build sheet below. It writes the email for you.','f055',[('Home','index.html'),('Contact','contact.html')],tag='FREE ESTIMATE', slot='contact.hero')+f'''
 <section class="sec contact-quick"><div class="wrap qc">
 <a class="qcard" href="tel:{TEL}">{ICON["phone"]}<span class="mono">CALL</span><b>{PHONE}</b></a>
 <a class="qcard" href="mailto:{EMAIL}">{ICON["mail"]}<span class="mono">EMAIL</span><b class="em">{EMAIL.replace("@","@<wbr>")}</b></a>

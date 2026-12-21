@@ -7,6 +7,8 @@ from fontTools.pens.transformPen import TransformPen
 import cairosvg
 D=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(D,'assets','brand'); os.makedirs(OUT,exist_ok=True)
 G='/usr/share/fonts/truetype/sand-box/google/'
+if not os.path.isfile(G+'Anton/Anton-Regular.ttf'):
+    G='/tmp/fonts/'
 NAVY='#0b2236'; INK='#07182a'; GOLD='#e8a838'; TEAL='#22a7bd'; CREAM='#f7f1e6'; ORANGE='#f26b1d'
 _f={}
 def font(name):

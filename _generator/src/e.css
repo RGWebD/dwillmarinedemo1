@@ -57,6 +57,9 @@
 .tlb button{position:absolute;border:0;background:rgba(255,255,255,.1);color:#fff;width:52px;height:52px;border-radius:50%;cursor:pointer;font-size:24px}
 .tlb .tl-x{top:16px;right:16px}.tlb .tl-p{left:14px;top:50%}.tlb .tl-n{right:14px;top:50%}
 .tlb .tl-c{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#c5d1dc;font-size:.9rem;padding:0 70px;margin:0}
+.photo-empty img,.photo-empty.sc-img,.photo-empty.tz-img,.photo-empty.fit-img,.photo-empty.ar-img{display:none}
+.slipframe.photo-empty .sf-img,.lf-slide.photo-empty{visibility:hidden}
+.lift.photo-empty .lf-frame{min-height:180px}
 /* reviews summary */
 .rv-sum{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;background:var(--navy);color:var(--cream);border-radius:var(--r);padding:30px;margin-bottom:46px}
 .rs-big{display:flex;flex-direction:column;align-items:center;gap:4px}

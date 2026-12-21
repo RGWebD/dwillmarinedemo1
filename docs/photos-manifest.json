@@ -1,0 +1,4116 @@
+{
+ "version": 1,
+ "repo": "RGWebD/dwillmarinedemo1",
+ "cats": [
+  {
+   "id": "all",
+   "label": "All work"
+  },
+  {
+   "id": "covered",
+   "label": "Covered docks & boathouses"
+  },
+  {
+   "id": "lifts",
+   "label": "Boat lifts & slips"
+  },
+  {
+   "id": "walk",
+   "label": "Walkways & boardwalks"
+  },
+  {
+   "id": "deck",
+   "label": "Pavilions, decks & stairs"
+  },
+  {
+   "id": "bulk",
+   "label": "Bulkheads & seawalls"
+  },
+  {
+   "id": "build",
+   "label": "On the build"
+  }
+ ],
+ "photos": {
+  "f003": {
+   "key": "f003",
+   "cat": "covered",
+   "alt": "Covered boat slip with a metal roof at the end of a new dock on open lake water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f003-1600.webp",
+   "srcSmall": "img/f003-800.webp",
+   "srcset": "img/f003-800.webp 800w, img/f003-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f013": {
+   "key": "f013",
+   "cat": "covered",
+   "alt": "Pressure-treated covered boathouse frame with heavy timber posts over the water",
+   "w": 1440,
+   "h": 1440,
+   "src": "img/f013-1600.webp",
+   "srcSmall": "img/f013-800.webp",
+   "srcset": "img/f013-800.webp 800w, img/f013-1600.webp 1440w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f015": {
+   "key": "f015",
+   "cat": "covered",
+   "alt": "Under the roof of a new covered dock looking out over a calm lake at sunset",
+   "w": 1536,
+   "h": 2037,
+   "src": "img/f015-1600.webp",
+   "srcSmall": "img/f015-800.webp",
+   "srcset": "img/f015-800.webp 800w, img/f015-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f017": {
+   "key": "f017",
+   "cat": "covered",
+   "alt": "Two-level covered dock with metal roofs and a walkway out to open water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f017-1600.webp",
+   "srcSmall": "img/f017-800.webp",
+   "srcset": "img/f017-800.webp 800w, img/f017-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f031": {
+   "key": "f031",
+   "cat": "covered",
+   "alt": "Hip-roof boathouse ceiling with exposed rafters and metal roofing over a new deck",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f031-1600.webp",
+   "srcSmall": "img/f031-800.webp",
+   "srcset": "img/f031-800.webp 800w, img/f031-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f034": {
+   "key": "f034",
+   "cat": "covered",
+   "alt": "Covered dock platform with a walkway leading back through the trees to shore",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f034-1600.webp",
+   "srcSmall": "img/f034-800.webp",
+   "srcset": "img/f034-800.webp 800w, img/f034-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f040": {
+   "key": "f040",
+   "cat": "covered",
+   "alt": "Dark metal roof boathouse at the end of a fresh pine walkway under blue sky",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f040-1600.webp",
+   "srcSmall": "img/f040-800.webp",
+   "srcset": "img/f040-800.webp 800w, img/f040-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f041": {
+   "key": "f041",
+   "cat": "covered",
+   "alt": "Wide covered platform with the walkway continuing out past the boathouse",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f041-1600.webp",
+   "srcSmall": "img/f041-800.webp",
+   "srcset": "img/f041-800.webp 800w, img/f041-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f051": {
+   "key": "f051",
+   "cat": "covered",
+   "alt": "Boathouse with a white metal hip roof and steps down from the walkway to the water",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f051-1600.webp",
+   "srcSmall": "img/f051-800.webp",
+   "srcset": "img/f051-800.webp 800w, img/f051-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f052": {
+   "key": "f052",
+   "cat": "covered",
+   "alt": "Long gray walkway leading to a covered boat slip on a wide lake",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f052-1600.webp",
+   "srcSmall": "img/f052-800.webp",
+   "srcset": "img/f052-800.webp 800w, img/f052-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f053": {
+   "key": "f053",
+   "cat": "covered",
+   "alt": "Covered boat slip with a hip roof standing over clear shallow lake water",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f053-1600.webp",
+   "srcSmall": "img/f053-800.webp",
+   "srcset": "img/f053-800.webp 800w, img/f053-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f054": {
+   "key": "f054",
+   "cat": "covered",
+   "alt": "Red metal roof boathouse beside a wooden walkway and lakeside grass",
+   "w": 946,
+   "h": 710,
+   "src": "img/f054-1600.webp",
+   "srcSmall": "img/f054-800.webp",
+   "srcset": "img/f054-800.webp 800w, img/f054-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f055": {
+   "key": "f055",
+   "cat": "covered",
+   "alt": "Covered dock with a dark roof and wood deck over the water on a clear day",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f055-1600.webp",
+   "srcSmall": "img/f055-800.webp",
+   "srcset": "img/f055-800.webp 800w, img/f055-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f071": {
+   "key": "f071",
+   "cat": "covered",
+   "alt": "Rain-wet deck under a new covered boathouse looking out over the lake",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f071-1600.webp",
+   "srcSmall": "img/f071-800.webp",
+   "srcset": "img/f071-800.webp 800w, img/f071-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f073": {
+   "key": "f073",
+   "cat": "covered",
+   "alt": "Covered boathouse with rope rail walkway on gray morning water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f073-1600.webp",
+   "srcSmall": "img/f073-800.webp",
+   "srcset": "img/f073-800.webp 800w, img/f073-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f085": {
+   "key": "f085",
+   "cat": "covered",
+   "alt": "Covered boathouse with railings at the end of a long dock at dusk",
+   "w": 946,
+   "h": 1682,
+   "src": "img/f085-1600.webp",
+   "srcSmall": "img/f085-800.webp",
+   "srcset": "img/f085-800.webp 800w, img/f085-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f091": {
+   "key": "f091",
+   "cat": "covered",
+   "alt": "Boathouse with a metal roof and open slips on dark river water under oaks",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f091-1600.webp",
+   "srcSmall": "img/f091-800.webp",
+   "srcset": "img/f091-800.webp 800w, img/f091-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f092": {
+   "key": "f092",
+   "cat": "covered",
+   "alt": "Large open deck with a covered boathouse on dark tannic water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f092-1600.webp",
+   "srcSmall": "img/f092-800.webp",
+   "srcset": "img/f092-800.webp 800w, img/f092-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f093": {
+   "key": "f093",
+   "cat": "covered",
+   "alt": "Pine walkway with pilings leading to a dark-roof boathouse under moss-draped oaks",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f093-1600.webp",
+   "srcSmall": "img/f093-800.webp",
+   "srcset": "img/f093-800.webp 800w, img/f093-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f095": {
+   "key": "f095",
+   "cat": "covered",
+   "alt": "Covered slip with boat lift beside a new wood dock on a cloudy day",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f095-1600.webp",
+   "srcSmall": "img/f095-800.webp",
+   "srcset": "img/f095-800.webp 800w, img/f095-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g07": {
+   "key": "g07",
+   "cat": "covered",
+   "alt": "Covered dock with a metal roof in front of a white lakefront house and palms",
+   "w": 1600,
+   "h": 1205,
+   "src": "img/g07-1600.webp",
+   "srcSmall": "img/g07-800.webp",
+   "srcset": "img/g07-800.webp 800w, img/g07-1600.webp 1600w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g08": {
+   "key": "g08",
+   "cat": "covered",
+   "alt": "New wood dock deck with a covered slip under live oaks",
+   "w": 1600,
+   "h": 1200,
+   "src": "img/g08-1600.webp",
+   "srcSmall": "img/g08-800.webp",
+   "srcset": "img/g08-800.webp 800w, img/g08-1600.webp 1600w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f044": {
+   "key": "f044",
+   "cat": "covered",
+   "alt": "Enclosed boathouse with gray composite decking and a gabled roof",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f044-1600.webp",
+   "srcSmall": "img/f044-800.webp",
+   "srcset": "img/f044-800.webp 800w, img/f044-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f045": {
+   "key": "f045",
+   "cat": "covered",
+   "alt": "Waterfront boathouse with an enclosed room standing over the water",
+   "w": 946,
+   "h": 950,
+   "src": "img/f045-1600.webp",
+   "srcSmall": "img/f045-800.webp",
+   "srcset": "img/f045-800.webp 800w, img/f045-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f046": {
+   "key": "f046",
+   "cat": "covered",
+   "alt": "Boathouse with an enclosed room and wraparound deck on a sunny lake",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f046-1600.webp",
+   "srcSmall": "img/f046-800.webp",
+   "srcset": "img/f046-800.webp 800w, img/f046-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f047": {
+   "key": "f047",
+   "cat": "covered",
+   "alt": "Gray composite deck around the enclosed room of a new boathouse",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f047-1600.webp",
+   "srcSmall": "img/f047-800.webp",
+   "srcset": "img/f047-800.webp 800w, img/f047-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f050": {
+   "key": "f050",
+   "cat": "covered",
+   "alt": "Boathouse with an enclosed room and stairs seen from the shoreline",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f050-1600.webp",
+   "srcSmall": "img/f050-800.webp",
+   "srcset": "img/f050-800.webp 800w, img/f050-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f002": {
+   "key": "f002",
+   "cat": "lifts",
+   "alt": "Inside a covered slip: lift cradle bunks hanging over the water",
+   "w": 1440,
+   "h": 1440,
+   "src": "img/f002-1600.webp",
+   "srcSmall": "img/f002-800.webp",
+   "srcset": "img/f002-800.webp 800w, img/f002-1600.webp 1440w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f012": {
+   "key": "f012",
+   "cat": "lifts",
+   "alt": "Boat raised on a lift inside a new covered slip",
+   "w": 1440,
+   "h": 1440,
+   "src": "img/f012-1600.webp",
+   "srcSmall": "img/f012-800.webp",
+   "srcset": "img/f012-800.webp 800w, img/f012-1600.webp 1440w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f083": {
+   "key": "f083",
+   "cat": "lifts",
+   "alt": "Boat lift cradle in an empty covered slip, seen from the walkway",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f083-1600.webp",
+   "srcSmall": "img/f083-800.webp",
+   "srcset": "img/f083-800.webp 800w, img/f083-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f084": {
+   "key": "f084",
+   "cat": "lifts",
+   "alt": "Covered slip with lift beams and cables over clear water",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f084-1600.webp",
+   "srcSmall": "img/f084-800.webp",
+   "srcset": "img/f084-800.webp 800w, img/f084-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f089": {
+   "key": "f089",
+   "cat": "lifts",
+   "alt": "Covered slip and lift on a lake dock with a deck alongside",
+   "w": 640,
+   "h": 853,
+   "src": "img/f089-800.webp",
+   "srcSmall": "img/f089-800.webp",
+   "srcset": "img/f089-800.webp 640w",
+   "sizes": [
+    800
+   ]
+  },
+  "f094": {
+   "key": "f094",
+   "cat": "lifts",
+   "alt": "Lift cradle and bunks in the slip of a new covered dock",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f094-1600.webp",
+   "srcSmall": "img/f094-800.webp",
+   "srcset": "img/f094-800.webp 800w, img/f094-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f096": {
+   "key": "f096",
+   "cat": "lifts",
+   "alt": "Covered slip with lift equipment and a wood walkway beside it",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f096-1600.webp",
+   "srcSmall": "img/f096-800.webp",
+   "srcset": "img/f096-800.webp 800w, img/f096-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g01": {
+   "key": "g01",
+   "cat": "lifts",
+   "alt": "Walkway between two covered boat slips with lift cradles",
+   "w": 1500,
+   "h": 2000,
+   "src": "img/g01-1600.webp",
+   "srcSmall": "img/g01-800.webp",
+   "srcset": "img/g01-800.webp 800w, img/g01-1600.webp 1500w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g03": {
+   "key": "g03",
+   "cat": "lifts",
+   "alt": "Lift cradle bunks in a covered slip next to a wood dock",
+   "w": 1600,
+   "h": 1200,
+   "src": "img/g03-1600.webp",
+   "srcSmall": "img/g03-800.webp",
+   "srcset": "img/g03-800.webp 800w, img/g03-1600.webp 1600w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g04": {
+   "key": "g04",
+   "cat": "lifts",
+   "alt": "Covered lift with a metal roof, jet skis and a grated non-wood walkway",
+   "w": 1600,
+   "h": 1600,
+   "src": "img/g04-1600.webp",
+   "srcSmall": "img/g04-800.webp",
+   "srcset": "img/g04-800.webp 800w, img/g04-1600.webp 1600w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g06": {
+   "key": "g06",
+   "cat": "lifts",
+   "alt": "View from under a covered slip toward a lakefront lawn and house",
+   "w": 1600,
+   "h": 1205,
+   "src": "img/g06-1600.webp",
+   "srcSmall": "img/g06-800.webp",
+   "srcset": "img/g06-800.webp 800w, img/g06-1600.webp 1600w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f032": {
+   "key": "f032",
+   "cat": "walk",
+   "alt": "Pine boardwalk winding through a shaded Florida hammock",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f032-1600.webp",
+   "srcSmall": "img/f032-800.webp",
+   "srcset": "img/f032-800.webp 800w, img/f032-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f033": {
+   "key": "f033",
+   "cat": "walk",
+   "alt": "Long dock across lily pads to a covered boathouse",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f033-1600.webp",
+   "srcSmall": "img/f033-800.webp",
+   "srcset": "img/f033-800.webp 800w, img/f033-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f035": {
+   "key": "f035",
+   "cat": "walk",
+   "alt": "Elevated boardwalk curving through palmettos and swamp",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f035-1600.webp",
+   "srcSmall": "img/f035-800.webp",
+   "srcset": "img/f035-800.webp 800w, img/f035-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f036": {
+   "key": "f036",
+   "cat": "walk",
+   "alt": "New boardwalk crossing low wetland ground into the woods",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f036-1600.webp",
+   "srcSmall": "img/f036-800.webp",
+   "srcset": "img/f036-800.webp 800w, img/f036-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f037": {
+   "key": "f037",
+   "cat": "walk",
+   "alt": "Straight pine boardwalk running through dense woods",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f037-1600.webp",
+   "srcSmall": "img/f037-800.webp",
+   "srcset": "img/f037-800.webp 800w, img/f037-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f038": {
+   "key": "f038",
+   "cat": "walk",
+   "alt": "Boardwalk path through tall trees to the water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f038-1600.webp",
+   "srcSmall": "img/f038-800.webp",
+   "srcset": "img/f038-800.webp 800w, img/f038-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f042": {
+   "key": "f042",
+   "cat": "walk",
+   "alt": "Long new dock running straight out over dark water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f042-1600.webp",
+   "srcSmall": "img/f042-800.webp",
+   "srcset": "img/f042-800.webp 800w, img/f042-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f043": {
+   "key": "f043",
+   "cat": "walk",
+   "alt": "Long dock reaching out past cypress trees and Spanish moss",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f043-1600.webp",
+   "srcSmall": "img/f043-800.webp",
+   "srcset": "img/f043-800.webp 800w, img/f043-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f072": {
+   "key": "f072",
+   "cat": "walk",
+   "alt": "Walkway with rope rail on posts stretching out over gray water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f072-1600.webp",
+   "srcSmall": "img/f072-800.webp",
+   "srcset": "img/f072-800.webp 800w, img/f072-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f074": {
+   "key": "f074",
+   "cat": "walk",
+   "alt": "Rain-darkened walkway with rope rail out to the lake",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f074-1600.webp",
+   "srcSmall": "img/f074-800.webp",
+   "srcset": "img/f074-800.webp 800w, img/f074-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f086": {
+   "key": "f086",
+   "cat": "walk",
+   "alt": "Walkway with wood railings from a sandy shore out to a lift",
+   "w": 946,
+   "h": 1082,
+   "src": "img/f086-1600.webp",
+   "srcSmall": "img/f086-800.webp",
+   "srcset": "img/f086-800.webp 800w, img/f086-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g10": {
+   "key": "g10",
+   "cat": "walk",
+   "alt": "Dock across lily pads to a covered slip on a bright lake",
+   "w": 1500,
+   "h": 2000,
+   "src": "img/g10-1600.webp",
+   "srcSmall": "img/g10-800.webp",
+   "srcset": "img/g10-800.webp 800w, img/g10-1600.webp 1500w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f018": {
+   "key": "f018",
+   "cat": "walk",
+   "alt": "Pilings and stair landing where a new walkway meets the water",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f018-1600.webp",
+   "srcSmall": "img/f018-800.webp",
+   "srcset": "img/f018-800.webp 800w, img/f018-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f066": {
+   "key": "f066",
+   "cat": "walk",
+   "alt": "Wood walkway leading from a new bulkhead out over the water",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f066-1600.webp",
+   "srcSmall": "img/f066-800.webp",
+   "srcset": "img/f066-800.webp 800w, img/f066-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f057": {
+   "key": "f057",
+   "cat": "deck",
+   "alt": "Brick path leading to a dock walkway and gazebo by the lake",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f057-1600.webp",
+   "srcSmall": "img/f057-800.webp",
+   "srcset": "img/f057-800.webp 800w, img/f057-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f058": {
+   "key": "f058",
+   "cat": "deck",
+   "alt": "Railed walkway out to a gazebo on a green lake",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f058-1600.webp",
+   "srcSmall": "img/f058-800.webp",
+   "srcset": "img/f058-800.webp 800w, img/f058-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f059": {
+   "key": "f059",
+   "cat": "deck",
+   "alt": "Railed dock and gazebo seen from the shoreline",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f059-1600.webp",
+   "srcSmall": "img/f059-800.webp",
+   "srcset": "img/f059-800.webp 800w, img/f059-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f060": {
+   "key": "f060",
+   "cat": "deck",
+   "alt": "Inside the railed walkway approaching a lakeside gazebo",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f060-1600.webp",
+   "srcSmall": "img/f060-800.webp",
+   "srcset": "img/f060-800.webp 800w, img/f060-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f061": {
+   "key": "f061",
+   "cat": "deck",
+   "alt": "Gazebo with benches and railings over the water",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f061-1600.webp",
+   "srcSmall": "img/f061-800.webp",
+   "srcset": "img/f061-800.webp 800w, img/f061-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f062": {
+   "key": "f062",
+   "cat": "deck",
+   "alt": "Long railed dock with a white-roof gazebo on a lake",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f062-1600.webp",
+   "srcSmall": "img/f062-800.webp",
+   "srcset": "img/f062-800.webp 800w, img/f062-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f010": {
+   "key": "f010",
+   "cat": "deck",
+   "alt": "Upper deck stairs and landing on a new covered dock",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f010-1600.webp",
+   "srcSmall": "img/f010-800.webp",
+   "srcset": "img/f010-800.webp 800w, img/f010-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f011": {
+   "key": "f011",
+   "cat": "deck",
+   "alt": "Covered dock with stairs up to an upper deck on a lakefront lawn",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f011-1600.webp",
+   "srcSmall": "img/f011-800.webp",
+   "srcset": "img/f011-800.webp 800w, img/f011-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f014": {
+   "key": "f014",
+   "cat": "build",
+   "alt": "Work barge with a crane setting pilings along a palm-lined canal",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f014-1600.webp",
+   "srcSmall": "img/f014-800.webp",
+   "srcset": "img/f014-800.webp 800w, img/f014-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f007": {
+   "key": "f007",
+   "cat": "bulk",
+   "alt": "New bulkhead cap running straight along the shoreline",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f007-1600.webp",
+   "srcSmall": "img/f007-800.webp",
+   "srcset": "img/f007-800.webp 800w, img/f007-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f008": {
+   "key": "f008",
+   "cat": "bulk",
+   "alt": "Finished bulkhead holding a curved lakefront yard",
+   "w": 1440,
+   "h": 1800,
+   "src": "img/f008-1600.webp",
+   "srcSmall": "img/f008-800.webp",
+   "srcset": "img/f008-800.webp 800w, img/f008-1600.webp 1440w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f027": {
+   "key": "f027",
+   "cat": "bulk",
+   "alt": "New bulkhead and backfill with a dock running out beside it",
+   "w": 946,
+   "h": 946,
+   "src": "img/f027-1600.webp",
+   "srcSmall": "img/f027-800.webp",
+   "srcset": "img/f027-800.webp 800w, img/f027-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f028": {
+   "key": "f028",
+   "cat": "bulk",
+   "alt": "Seawall along the shore behind a new walkway and dock",
+   "w": 946,
+   "h": 762,
+   "src": "img/f028-1600.webp",
+   "srcSmall": "img/f028-800.webp",
+   "srcset": "img/f028-800.webp 800w, img/f028-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f063": {
+   "key": "f063",
+   "cat": "bulk",
+   "alt": "Freshly built bulkhead with clean sand backfill along a canal",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f063-1600.webp",
+   "srcSmall": "img/f063-800.webp",
+   "srcset": "img/f063-800.webp 800w, img/f063-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f064": {
+   "key": "f064",
+   "cat": "bulk",
+   "alt": "Corner of a new bulkhead with sand backfill and steps",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f064-1600.webp",
+   "srcSmall": "img/f064-800.webp",
+   "srcset": "img/f064-800.webp 800w, img/f064-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f065": {
+   "key": "f065",
+   "cat": "bulk",
+   "alt": "Sand-filled yard behind a new bulkhead wall",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f065-1600.webp",
+   "srcSmall": "img/f065-800.webp",
+   "srcset": "img/f065-800.webp 800w, img/f065-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f067": {
+   "key": "f067",
+   "cat": "bulk",
+   "alt": "Long new bulkhead with level sand backfill",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f067-1600.webp",
+   "srcSmall": "img/f067-800.webp",
+   "srcset": "img/f067-800.webp 800w, img/f067-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f068": {
+   "key": "f068",
+   "cat": "bulk",
+   "alt": "Finished bulkhead behind water plants along a lakeshore",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f068-1600.webp",
+   "srcSmall": "img/f068-800.webp",
+   "srcset": "img/f068-800.webp 800w, img/f068-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f069": {
+   "key": "f069",
+   "cat": "bulk",
+   "alt": "Bulkhead and walkway along a wooded shoreline",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f069-1600.webp",
+   "srcSmall": "img/f069-800.webp",
+   "srcset": "img/f069-800.webp 800w, img/f069-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f082": {
+   "key": "f082",
+   "cat": "bulk",
+   "alt": "Long bulkhead and dock along a lakefront yard",
+   "w": 946,
+   "h": 946,
+   "src": "img/f082-1600.webp",
+   "srcSmall": "img/f082-800.webp",
+   "srcset": "img/f082-800.webp 800w, img/f082-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f081": {
+   "key": "f081",
+   "cat": "walk",
+   "alt": "Long dock running out from a sandy shoreline under Spanish moss",
+   "w": 946,
+   "h": 1918,
+   "src": "img/f081-1600.webp",
+   "srcSmall": "img/f081-800.webp",
+   "srcset": "img/f081-800.webp 800w, img/f081-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f004": {
+   "key": "f004",
+   "cat": "build",
+   "alt": "Boathouse roof framing going up over a new dock",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f004-1600.webp",
+   "srcSmall": "img/f004-800.webp",
+   "srcset": "img/f004-800.webp 800w, img/f004-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f005": {
+   "key": "f005",
+   "cat": "build",
+   "alt": "Rafters set on a new covered dock before the roof goes on",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f005-1600.webp",
+   "srcSmall": "img/f005-800.webp",
+   "srcset": "img/f005-800.webp 800w, img/f005-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f006": {
+   "key": "f006",
+   "cat": "build",
+   "alt": "Roof framing casting shadows across a new deck",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f006-1600.webp",
+   "srcSmall": "img/f006-800.webp",
+   "srcset": "img/f006-800.webp 800w, img/f006-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f016": {
+   "key": "f016",
+   "cat": "build",
+   "alt": "Framing an upper deck and stairs on a covered dock",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f016-1600.webp",
+   "srcSmall": "img/f016-800.webp",
+   "srcset": "img/f016-800.webp 800w, img/f016-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f056": {
+   "key": "f056",
+   "cat": "build",
+   "alt": "Looking up at the framing of a hip-roof boathouse",
+   "w": 946,
+   "h": 1262,
+   "src": "img/f056-1600.webp",
+   "srcSmall": "img/f056-800.webp",
+   "srcset": "img/f056-800.webp 800w, img/f056-1600.webp 946w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "g02": {
+   "key": "g02",
+   "cat": "build",
+   "alt": "Crew on the work barge setting pilings in the lake",
+   "w": 1500,
+   "h": 2000,
+   "src": "img/g02-1600.webp",
+   "srcSmall": "img/g02-800.webp",
+   "srcset": "img/g02-800.webp 800w, img/g02-1600.webp 1500w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f029": {
+   "key": "f029",
+   "cat": "build",
+   "alt": "Metal roof panels staged on a new covered dock",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f029-1600.webp",
+   "srcSmall": "img/f029-800.webp",
+   "srcset": "img/f029-800.webp 800w, img/f029-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "f030": {
+   "key": "f030",
+   "cat": "build",
+   "alt": "Roofing panels staged beside a new walkway and boathouse",
+   "w": 1536,
+   "h": 2048,
+   "src": "img/f030-1600.webp",
+   "srcSmall": "img/f030-800.webp",
+   "srcset": "img/f030-800.webp 800w, img/f030-1600.webp 1536w",
+   "sizes": [
+    800,
+    1600
+   ]
+  },
+  "p01": {
+   "key": "p01",
+   "cat": "covered",
+   "alt": "Screened boathouse with a metal roof beneath a moss-draped cypress on the lake",
+   "w": 720,
+   "h": 720,
+   "src": "img/p01-800.webp",
+   "srcSmall": "img/p01-800.webp",
+   "srcset": "img/p01-800.webp 720w",
+   "sizes": [
+    800
+   ]
+  }
+ },
+ "lists": {
+  "home.hero": [
+   "f003",
+   "f093",
+   "f033",
+   "f060",
+   "f052",
+   "f091"
+  ],
+  "gallery": [
+   "f003",
+   "f013",
+   "f015",
+   "f017",
+   "f031",
+   "f034",
+   "f040",
+   "f041",
+   "f044",
+   "f045",
+   "f046",
+   "f047",
+   "f050",
+   "f051",
+   "f052",
+   "f053",
+   "f054",
+   "f055",
+   "f071",
+   "f073",
+   "f085",
+   "f091",
+   "f092",
+   "f093",
+   "f095",
+   "g07",
+   "g08",
+   "p01",
+   "f002",
+   "f012",
+   "f083",
+   "f084",
+   "f089",
+   "f094",
+   "f096",
+   "g01",
+   "g03",
+   "g04",
+   "g06",
+   "f018",
+   "f032",
+   "f033",
+   "f035",
+   "f036",
+   "f037",
+   "f038",
+   "f042",
+   "f043",
+   "f066",
+   "f072",
+   "f074",
+   "f081",
+   "f086",
+   "g10",
+   "f010",
+   "f011",
+   "f057",
+   "f058",
+   "f059",
+   "f060",
+   "f061",
+   "f062",
+   "f007",
+   "f008",
+   "f027",
+   "f028",
+   "f063",
+   "f064",
+   "f065",
+   "f067",
+   "f068",
+   "f069",
+   "f082",
+   "f004",
+   "f005",
+   "f006",
+   "f014",
+   "f016",
+   "f029",
+   "f030",
+   "f056",
+   "g02"
+  ],
+  "service.docks-boathouses.recent": [
+   "f003",
+   "f013",
+   "f015",
+   "f017",
+   "f031",
+   "f034",
+   "f041",
+   "f051"
+  ],
+  "service.boat-lifts.recent": [
+   "f002",
+   "f012",
+   "f084",
+   "f089",
+   "f096",
+   "g01",
+   "g03",
+   "g04"
+  ],
+  "service.bulkheads-seawalls.recent": [
+   "f007",
+   "f008",
+   "f027",
+   "f028",
+   "f064",
+   "f065",
+   "f068",
+   "f069"
+  ],
+  "service.walkways-boardwalks.recent": [
+   "f033",
+   "f035",
+   "f036",
+   "f038",
+   "f042",
+   "f043",
+   "f072",
+   "f074"
+  ],
+  "service.rebuilds-repairs.recent": [
+   "f072",
+   "f074",
+   "f010",
+   "f016",
+   "f004",
+   "f005",
+   "f056",
+   "f017"
+  ]
+ },
+ "sections": [
+  {
+   "id": "home",
+   "heading": "These are the photos on the Front Page",
+   "page": "index.html",
+   "groups": [
+    {
+     "id": "home.hero",
+     "heading": "Front page hero: boat-lift photo carousel",
+     "help": "These photos rotate in the boat-lift frame on the right side of the Front Page.",
+     "kind": "list",
+     "listId": "home.hero",
+     "page": "index.html",
+     "allowAdd": true,
+     "slots": [
+      {
+       "id": "home.hero.0",
+       "key": "f003",
+       "label": "Front page hero carousel, photo 1 of 6",
+       "page": "index.html",
+       "kind": "list",
+       "listId": "home.hero",
+       "cat": "covered",
+       "alt": "Covered boat slip with a metal roof at the end of a new dock on open lake water",
+       "src": "img/f003-1600.webp",
+       "srcSmall": "img/f003-800.webp",
+       "srcset": "img/f003-800.webp 800w, img/f003-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.hero.1",
+       "key": "f093",
+       "label": "Front page hero carousel, photo 2 of 6",
+       "page": "index.html",
+       "kind": "list",
+       "listId": "home.hero",
+       "cat": "covered",
+       "alt": "Pine walkway with pilings leading to a dark-roof boathouse under moss-draped oaks",
+       "src": "img/f093-1600.webp",
+       "srcSmall": "img/f093-800.webp",
+       "srcset": "img/f093-800.webp 800w, img/f093-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.hero.2",
+       "key": "f033",
+       "label": "Front page hero carousel, photo 3 of 6",
+       "page": "index.html",
+       "kind": "list",
+       "listId": "home.hero",
+       "cat": "walk",
+       "alt": "Long dock across lily pads to a covered boathouse",
+       "src": "img/f033-1600.webp",
+       "srcSmall": "img/f033-800.webp",
+       "srcset": "img/f033-800.webp 800w, img/f033-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.hero.3",
+       "key": "f060",
+       "label": "Front page hero carousel, photo 4 of 6",
+       "page": "index.html",
+       "kind": "list",
+       "listId": "home.hero",
+       "cat": "deck",
+       "alt": "Inside the railed walkway approaching a lakeside gazebo",
+       "src": "img/f060-1600.webp",
+       "srcSmall": "img/f060-800.webp",
+       "srcset": "img/f060-800.webp 800w, img/f060-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "home.hero.4",
+       "key": "f052",
+       "label": "Front page hero carousel, photo 5 of 6",
+       "page": "index.html",
+       "kind": "list",
+       "listId": "home.hero",
+       "cat": "covered",
+       "alt": "Long gray walkway leading to a covered boat slip on a wide lake",
+       "src": "img/f052-1600.webp",
+       "srcSmall": "img/f052-800.webp",
+       "srcset": "img/f052-800.webp 800w, img/f052-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "home.hero.5",
+       "key": "f091",
+       "label": "Front page hero carousel, photo 6 of 6",
+       "page": "index.html",
+       "kind": "list",
+       "listId": "home.hero",
+       "cat": "covered",
+       "alt": "Boathouse with a metal roof and open slips on dark river water under oaks",
+       "src": "img/f091-1600.webp",
+       "srcSmall": "img/f091-800.webp",
+       "srcset": "img/f091-800.webp 800w, img/f091-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "home.services",
+     "heading": "Front page service cards",
+     "help": "These photos sit on the five service cards under \u201cEverything we build on the water.\u201d",
+     "kind": "singles",
+     "page": "index.html",
+     "slots": [
+      {
+       "id": "home.service.docks-boathouses",
+       "key": "f040",
+       "label": "Front page service card: Docks & Boathouses",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Dark metal roof boathouse at the end of a fresh pine walkway under blue sky",
+       "src": "img/f040-1600.webp",
+       "srcSmall": "img/f040-800.webp",
+       "srcset": "img/f040-800.webp 800w, img/f040-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.service.boat-lifts",
+       "key": "f094",
+       "label": "Front page service card: Boat Lifts",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "lifts",
+       "alt": "Lift cradle and bunks in the slip of a new covered dock",
+       "src": "img/f094-1600.webp",
+       "srcSmall": "img/f094-800.webp",
+       "srcset": "img/f094-800.webp 800w, img/f094-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.service.bulkheads-seawalls",
+       "key": "f063",
+       "label": "Front page service card: Bulkheads & Seawalls",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "bulk",
+       "alt": "Freshly built bulkhead with clean sand backfill along a canal",
+       "src": "img/f063-1600.webp",
+       "srcSmall": "img/f063-800.webp",
+       "srcset": "img/f063-800.webp 800w, img/f063-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "home.service.walkways-boardwalks",
+       "key": "f037",
+       "label": "Front page service card: Walkways & Boardwalks",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Straight pine boardwalk running through dense woods",
+       "src": "img/f037-1600.webp",
+       "srcSmall": "img/f037-800.webp",
+       "srcset": "img/f037-800.webp 800w, img/f037-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.service.rebuilds-repairs",
+       "key": "f071",
+       "label": "Front page service card: Rebuilds, Redecks & Tear-Outs",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Rain-wet deck under a new covered boathouse looking out over the lake",
+       "src": "img/f071-1600.webp",
+       "srcSmall": "img/f071-800.webp",
+       "srcset": "img/f071-800.webp 800w, img/f071-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "home.teasers",
+     "heading": "Front page \u201cSee more\u201d cards",
+     "help": "These photos sit on the three cards near the bottom of the Front Page.",
+     "kind": "singles",
+     "page": "index.html",
+     "slots": [
+      {
+       "id": "home.teaser.gallery",
+       "key": "f092",
+       "label": "Front page teaser card: Walk the dock (opens the Gallery)",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Large open deck with a covered boathouse on dark tannic water",
+       "src": "img/f092-1600.webp",
+       "srcSmall": "img/f092-800.webp",
+       "srcset": "img/f092-800.webp 800w, img/f092-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.teaser.areas",
+       "key": "f043",
+       "label": "Front page teaser card: Home waters (opens Service area)",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Long dock reaching out past cypress trees and Spanish moss",
+       "src": "img/f043-1600.webp",
+       "srcSmall": "img/f043-800.webp",
+       "srcset": "img/f043-800.webp 800w, img/f043-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "home.teaser.about",
+       "key": "p01",
+       "label": "Front page teaser card: Family owned (opens About)",
+       "page": "index.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Screened boathouse with a metal roof beneath a moss-draped cypress on the lake",
+       "src": "img/p01-800.webp",
+       "srcSmall": "img/p01-800.webp",
+       "srcset": "img/p01-800.webp 720w",
+       "w": 720,
+       "h": 720
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gallery",
+   "heading": "These are the photos in the Gallery",
+   "page": "gallery.html",
+   "groups": [
+    {
+     "id": "gallery.hero",
+     "heading": "Gallery page top photo",
+     "help": "This photo sits in the framed slip at the top of the Gallery page.",
+     "kind": "singles",
+     "page": "gallery.html",
+     "slots": [
+      {
+       "id": "gallery.hero",
+       "key": "f033",
+       "label": "Gallery page: photo in the framed slip at the top",
+       "page": "gallery.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Long dock across lily pads to a covered boathouse",
+       "src": "img/f033-1600.webp",
+       "srcSmall": "img/f033-800.webp",
+       "srcset": "img/f033-800.webp 800w, img/f033-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "gallery.items",
+     "heading": "Gallery photo grid",
+     "help": "These are every photo in the Gallery grid. You can add, remove, reorder, and change the category filter.",
+     "kind": "list",
+     "listId": "gallery",
+     "page": "gallery.html",
+     "allowAdd": true,
+     "hasCategory": true,
+     "slots": [
+      {
+       "id": "gallery.item.f003",
+       "key": "f003",
+       "label": "Gallery photo: Covered boat slip with a metal roof at the end of a new dock on open lake water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered boat slip with a metal roof at the end of a new dock on open lake water",
+       "src": "img/f003-1600.webp",
+       "srcSmall": "img/f003-800.webp",
+       "srcset": "img/f003-800.webp 800w, img/f003-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f013",
+       "key": "f013",
+       "label": "Gallery photo: Pressure-treated covered boathouse frame with heavy timber posts over the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Pressure-treated covered boathouse frame with heavy timber posts over the water",
+       "src": "img/f013-1600.webp",
+       "srcSmall": "img/f013-800.webp",
+       "srcset": "img/f013-800.webp 800w, img/f013-1600.webp 1440w",
+       "w": 1440,
+       "h": 1440
+      },
+      {
+       "id": "gallery.item.f015",
+       "key": "f015",
+       "label": "Gallery photo: Under the roof of a new covered dock looking out over a calm lake at sunset",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Under the roof of a new covered dock looking out over a calm lake at sunset",
+       "src": "img/f015-1600.webp",
+       "srcSmall": "img/f015-800.webp",
+       "srcset": "img/f015-800.webp 800w, img/f015-1600.webp 1536w",
+       "w": 1536,
+       "h": 2037
+      },
+      {
+       "id": "gallery.item.f017",
+       "key": "f017",
+       "label": "Gallery photo: Two-level covered dock with metal roofs and a walkway out to open water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Two-level covered dock with metal roofs and a walkway out to open water",
+       "src": "img/f017-1600.webp",
+       "srcSmall": "img/f017-800.webp",
+       "srcset": "img/f017-800.webp 800w, img/f017-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f031",
+       "key": "f031",
+       "label": "Gallery photo: Hip-roof boathouse ceiling with exposed rafters and metal roofing over a new deck",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Hip-roof boathouse ceiling with exposed rafters and metal roofing over a new deck",
+       "src": "img/f031-1600.webp",
+       "srcSmall": "img/f031-800.webp",
+       "srcset": "img/f031-800.webp 800w, img/f031-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f034",
+       "key": "f034",
+       "label": "Gallery photo: Covered dock platform with a walkway leading back through the trees to shore",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered dock platform with a walkway leading back through the trees to shore",
+       "src": "img/f034-1600.webp",
+       "srcSmall": "img/f034-800.webp",
+       "srcset": "img/f034-800.webp 800w, img/f034-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f040",
+       "key": "f040",
+       "label": "Gallery photo: Dark metal roof boathouse at the end of a fresh pine walkway under blue sky",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Dark metal roof boathouse at the end of a fresh pine walkway under blue sky",
+       "src": "img/f040-1600.webp",
+       "srcSmall": "img/f040-800.webp",
+       "srcset": "img/f040-800.webp 800w, img/f040-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f041",
+       "key": "f041",
+       "label": "Gallery photo: Wide covered platform with the walkway continuing out past the boathouse",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Wide covered platform with the walkway continuing out past the boathouse",
+       "src": "img/f041-1600.webp",
+       "srcSmall": "img/f041-800.webp",
+       "srcset": "img/f041-800.webp 800w, img/f041-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f044",
+       "key": "f044",
+       "label": "Gallery photo: Enclosed boathouse with gray composite decking and a gabled roof",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Enclosed boathouse with gray composite decking and a gabled roof",
+       "src": "img/f044-1600.webp",
+       "srcSmall": "img/f044-800.webp",
+       "srcset": "img/f044-800.webp 800w, img/f044-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f045",
+       "key": "f045",
+       "label": "Gallery photo: Waterfront boathouse with an enclosed room standing over the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Waterfront boathouse with an enclosed room standing over the water",
+       "src": "img/f045-1600.webp",
+       "srcSmall": "img/f045-800.webp",
+       "srcset": "img/f045-800.webp 800w, img/f045-1600.webp 946w",
+       "w": 946,
+       "h": 950
+      },
+      {
+       "id": "gallery.item.f046",
+       "key": "f046",
+       "label": "Gallery photo: Boathouse with an enclosed room and wraparound deck on a sunny lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Boathouse with an enclosed room and wraparound deck on a sunny lake",
+       "src": "img/f046-1600.webp",
+       "srcSmall": "img/f046-800.webp",
+       "srcset": "img/f046-800.webp 800w, img/f046-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f047",
+       "key": "f047",
+       "label": "Gallery photo: Gray composite deck around the enclosed room of a new boathouse",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Gray composite deck around the enclosed room of a new boathouse",
+       "src": "img/f047-1600.webp",
+       "srcSmall": "img/f047-800.webp",
+       "srcset": "img/f047-800.webp 800w, img/f047-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f050",
+       "key": "f050",
+       "label": "Gallery photo: Boathouse with an enclosed room and stairs seen from the shoreline",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Boathouse with an enclosed room and stairs seen from the shoreline",
+       "src": "img/f050-1600.webp",
+       "srcSmall": "img/f050-800.webp",
+       "srcset": "img/f050-800.webp 800w, img/f050-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f051",
+       "key": "f051",
+       "label": "Gallery photo: Boathouse with a white metal hip roof and steps down from the walkway to the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Boathouse with a white metal hip roof and steps down from the walkway to the water",
+       "src": "img/f051-1600.webp",
+       "srcSmall": "img/f051-800.webp",
+       "srcset": "img/f051-800.webp 800w, img/f051-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f052",
+       "key": "f052",
+       "label": "Gallery photo: Long gray walkway leading to a covered boat slip on a wide lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Long gray walkway leading to a covered boat slip on a wide lake",
+       "src": "img/f052-1600.webp",
+       "srcSmall": "img/f052-800.webp",
+       "srcset": "img/f052-800.webp 800w, img/f052-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f053",
+       "key": "f053",
+       "label": "Gallery photo: Covered boat slip with a hip roof standing over clear shallow lake water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered boat slip with a hip roof standing over clear shallow lake water",
+       "src": "img/f053-1600.webp",
+       "srcSmall": "img/f053-800.webp",
+       "srcset": "img/f053-800.webp 800w, img/f053-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f054",
+       "key": "f054",
+       "label": "Gallery photo: Red metal roof boathouse beside a wooden walkway and lakeside grass",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Red metal roof boathouse beside a wooden walkway and lakeside grass",
+       "src": "img/f054-1600.webp",
+       "srcSmall": "img/f054-800.webp",
+       "srcset": "img/f054-800.webp 800w, img/f054-1600.webp 946w",
+       "w": 946,
+       "h": 710
+      },
+      {
+       "id": "gallery.item.f055",
+       "key": "f055",
+       "label": "Gallery photo: Covered dock with a dark roof and wood deck over the water on a clear day",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered dock with a dark roof and wood deck over the water on a clear day",
+       "src": "img/f055-1600.webp",
+       "srcSmall": "img/f055-800.webp",
+       "srcset": "img/f055-800.webp 800w, img/f055-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f071",
+       "key": "f071",
+       "label": "Gallery photo: Rain-wet deck under a new covered boathouse looking out over the lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Rain-wet deck under a new covered boathouse looking out over the lake",
+       "src": "img/f071-1600.webp",
+       "srcSmall": "img/f071-800.webp",
+       "srcset": "img/f071-800.webp 800w, img/f071-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f073",
+       "key": "f073",
+       "label": "Gallery photo: Covered boathouse with rope rail walkway on gray morning water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered boathouse with rope rail walkway on gray morning water",
+       "src": "img/f073-1600.webp",
+       "srcSmall": "img/f073-800.webp",
+       "srcset": "img/f073-800.webp 800w, img/f073-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f085",
+       "key": "f085",
+       "label": "Gallery photo: Covered boathouse with railings at the end of a long dock at dusk",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered boathouse with railings at the end of a long dock at dusk",
+       "src": "img/f085-1600.webp",
+       "srcSmall": "img/f085-800.webp",
+       "srcset": "img/f085-800.webp 800w, img/f085-1600.webp 946w",
+       "w": 946,
+       "h": 1682
+      },
+      {
+       "id": "gallery.item.f091",
+       "key": "f091",
+       "label": "Gallery photo: Boathouse with a metal roof and open slips on dark river water under oaks",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Boathouse with a metal roof and open slips on dark river water under oaks",
+       "src": "img/f091-1600.webp",
+       "srcSmall": "img/f091-800.webp",
+       "srcset": "img/f091-800.webp 800w, img/f091-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f092",
+       "key": "f092",
+       "label": "Gallery photo: Large open deck with a covered boathouse on dark tannic water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Large open deck with a covered boathouse on dark tannic water",
+       "src": "img/f092-1600.webp",
+       "srcSmall": "img/f092-800.webp",
+       "srcset": "img/f092-800.webp 800w, img/f092-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f093",
+       "key": "f093",
+       "label": "Gallery photo: Pine walkway with pilings leading to a dark-roof boathouse under moss-draped oaks",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Pine walkway with pilings leading to a dark-roof boathouse under moss-draped oaks",
+       "src": "img/f093-1600.webp",
+       "srcSmall": "img/f093-800.webp",
+       "srcset": "img/f093-800.webp 800w, img/f093-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f095",
+       "key": "f095",
+       "label": "Gallery photo: Covered slip with boat lift beside a new wood dock on a cloudy day",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered slip with boat lift beside a new wood dock on a cloudy day",
+       "src": "img/f095-1600.webp",
+       "srcSmall": "img/f095-800.webp",
+       "srcset": "img/f095-800.webp 800w, img/f095-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.g07",
+       "key": "g07",
+       "label": "Gallery photo: Covered dock with a metal roof in front of a white lakefront house and palms",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Covered dock with a metal roof in front of a white lakefront house and palms",
+       "src": "img/g07-1600.webp",
+       "srcSmall": "img/g07-800.webp",
+       "srcset": "img/g07-800.webp 800w, img/g07-1600.webp 1600w",
+       "w": 1600,
+       "h": 1205
+      },
+      {
+       "id": "gallery.item.g08",
+       "key": "g08",
+       "label": "Gallery photo: New wood dock deck with a covered slip under live oaks",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "New wood dock deck with a covered slip under live oaks",
+       "src": "img/g08-1600.webp",
+       "srcSmall": "img/g08-800.webp",
+       "srcset": "img/g08-800.webp 800w, img/g08-1600.webp 1600w",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "id": "gallery.item.p01",
+       "key": "p01",
+       "label": "Gallery photo: Screened boathouse with a metal roof beneath a moss-draped cypress on the lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "covered",
+       "alt": "Screened boathouse with a metal roof beneath a moss-draped cypress on the lake",
+       "src": "img/p01-800.webp",
+       "srcSmall": "img/p01-800.webp",
+       "srcset": "img/p01-800.webp 720w",
+       "w": 720,
+       "h": 720
+      },
+      {
+       "id": "gallery.item.f002",
+       "key": "f002",
+       "label": "Gallery photo: Inside a covered slip: lift cradle bunks hanging over the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Inside a covered slip: lift cradle bunks hanging over the water",
+       "src": "img/f002-1600.webp",
+       "srcSmall": "img/f002-800.webp",
+       "srcset": "img/f002-800.webp 800w, img/f002-1600.webp 1440w",
+       "w": 1440,
+       "h": 1440
+      },
+      {
+       "id": "gallery.item.f012",
+       "key": "f012",
+       "label": "Gallery photo: Boat raised on a lift inside a new covered slip",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Boat raised on a lift inside a new covered slip",
+       "src": "img/f012-1600.webp",
+       "srcSmall": "img/f012-800.webp",
+       "srcset": "img/f012-800.webp 800w, img/f012-1600.webp 1440w",
+       "w": 1440,
+       "h": 1440
+      },
+      {
+       "id": "gallery.item.f083",
+       "key": "f083",
+       "label": "Gallery photo: Boat lift cradle in an empty covered slip, seen from the walkway",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Boat lift cradle in an empty covered slip, seen from the walkway",
+       "src": "img/f083-1600.webp",
+       "srcSmall": "img/f083-800.webp",
+       "srcset": "img/f083-800.webp 800w, img/f083-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f084",
+       "key": "f084",
+       "label": "Gallery photo: Covered slip with lift beams and cables over clear water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Covered slip with lift beams and cables over clear water",
+       "src": "img/f084-1600.webp",
+       "srcSmall": "img/f084-800.webp",
+       "srcset": "img/f084-800.webp 800w, img/f084-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f089",
+       "key": "f089",
+       "label": "Gallery photo: Covered slip and lift on a lake dock with a deck alongside",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Covered slip and lift on a lake dock with a deck alongside",
+       "src": "img/f089-800.webp",
+       "srcSmall": "img/f089-800.webp",
+       "srcset": "img/f089-800.webp 640w",
+       "w": 640,
+       "h": 853
+      },
+      {
+       "id": "gallery.item.f094",
+       "key": "f094",
+       "label": "Gallery photo: Lift cradle and bunks in the slip of a new covered dock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Lift cradle and bunks in the slip of a new covered dock",
+       "src": "img/f094-1600.webp",
+       "srcSmall": "img/f094-800.webp",
+       "srcset": "img/f094-800.webp 800w, img/f094-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f096",
+       "key": "f096",
+       "label": "Gallery photo: Covered slip with lift equipment and a wood walkway beside it",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Covered slip with lift equipment and a wood walkway beside it",
+       "src": "img/f096-1600.webp",
+       "srcSmall": "img/f096-800.webp",
+       "srcset": "img/f096-800.webp 800w, img/f096-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.g01",
+       "key": "g01",
+       "label": "Gallery photo: Walkway between two covered boat slips with lift cradles",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Walkway between two covered boat slips with lift cradles",
+       "src": "img/g01-1600.webp",
+       "srcSmall": "img/g01-800.webp",
+       "srcset": "img/g01-800.webp 800w, img/g01-1600.webp 1500w",
+       "w": 1500,
+       "h": 2000
+      },
+      {
+       "id": "gallery.item.g03",
+       "key": "g03",
+       "label": "Gallery photo: Lift cradle bunks in a covered slip next to a wood dock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Lift cradle bunks in a covered slip next to a wood dock",
+       "src": "img/g03-1600.webp",
+       "srcSmall": "img/g03-800.webp",
+       "srcset": "img/g03-800.webp 800w, img/g03-1600.webp 1600w",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "id": "gallery.item.g04",
+       "key": "g04",
+       "label": "Gallery photo: Covered lift with a metal roof, jet skis and a grated non-wood walkway",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "Covered lift with a metal roof, jet skis and a grated non-wood walkway",
+       "src": "img/g04-1600.webp",
+       "srcSmall": "img/g04-800.webp",
+       "srcset": "img/g04-800.webp 800w, img/g04-1600.webp 1600w",
+       "w": 1600,
+       "h": 1600
+      },
+      {
+       "id": "gallery.item.g06",
+       "key": "g06",
+       "label": "Gallery photo: View from under a covered slip toward a lakefront lawn and house",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "lifts",
+       "alt": "View from under a covered slip toward a lakefront lawn and house",
+       "src": "img/g06-1600.webp",
+       "srcSmall": "img/g06-800.webp",
+       "srcset": "img/g06-800.webp 800w, img/g06-1600.webp 1600w",
+       "w": 1600,
+       "h": 1205
+      },
+      {
+       "id": "gallery.item.f018",
+       "key": "f018",
+       "label": "Gallery photo: Pilings and stair landing where a new walkway meets the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Pilings and stair landing where a new walkway meets the water",
+       "src": "img/f018-1600.webp",
+       "srcSmall": "img/f018-800.webp",
+       "srcset": "img/f018-800.webp 800w, img/f018-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f032",
+       "key": "f032",
+       "label": "Gallery photo: Pine boardwalk winding through a shaded Florida hammock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Pine boardwalk winding through a shaded Florida hammock",
+       "src": "img/f032-1600.webp",
+       "srcSmall": "img/f032-800.webp",
+       "srcset": "img/f032-800.webp 800w, img/f032-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f033",
+       "key": "f033",
+       "label": "Gallery photo: Long dock across lily pads to a covered boathouse",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Long dock across lily pads to a covered boathouse",
+       "src": "img/f033-1600.webp",
+       "srcSmall": "img/f033-800.webp",
+       "srcset": "img/f033-800.webp 800w, img/f033-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f035",
+       "key": "f035",
+       "label": "Gallery photo: Elevated boardwalk curving through palmettos and swamp",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Elevated boardwalk curving through palmettos and swamp",
+       "src": "img/f035-1600.webp",
+       "srcSmall": "img/f035-800.webp",
+       "srcset": "img/f035-800.webp 800w, img/f035-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f036",
+       "key": "f036",
+       "label": "Gallery photo: New boardwalk crossing low wetland ground into the woods",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "New boardwalk crossing low wetland ground into the woods",
+       "src": "img/f036-1600.webp",
+       "srcSmall": "img/f036-800.webp",
+       "srcset": "img/f036-800.webp 800w, img/f036-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f037",
+       "key": "f037",
+       "label": "Gallery photo: Straight pine boardwalk running through dense woods",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Straight pine boardwalk running through dense woods",
+       "src": "img/f037-1600.webp",
+       "srcSmall": "img/f037-800.webp",
+       "srcset": "img/f037-800.webp 800w, img/f037-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f038",
+       "key": "f038",
+       "label": "Gallery photo: Boardwalk path through tall trees to the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Boardwalk path through tall trees to the water",
+       "src": "img/f038-1600.webp",
+       "srcSmall": "img/f038-800.webp",
+       "srcset": "img/f038-800.webp 800w, img/f038-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f042",
+       "key": "f042",
+       "label": "Gallery photo: Long new dock running straight out over dark water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Long new dock running straight out over dark water",
+       "src": "img/f042-1600.webp",
+       "srcSmall": "img/f042-800.webp",
+       "srcset": "img/f042-800.webp 800w, img/f042-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f043",
+       "key": "f043",
+       "label": "Gallery photo: Long dock reaching out past cypress trees and Spanish moss",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Long dock reaching out past cypress trees and Spanish moss",
+       "src": "img/f043-1600.webp",
+       "srcSmall": "img/f043-800.webp",
+       "srcset": "img/f043-800.webp 800w, img/f043-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f066",
+       "key": "f066",
+       "label": "Gallery photo: Wood walkway leading from a new bulkhead out over the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Wood walkway leading from a new bulkhead out over the water",
+       "src": "img/f066-1600.webp",
+       "srcSmall": "img/f066-800.webp",
+       "srcset": "img/f066-800.webp 800w, img/f066-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f072",
+       "key": "f072",
+       "label": "Gallery photo: Walkway with rope rail on posts stretching out over gray water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Walkway with rope rail on posts stretching out over gray water",
+       "src": "img/f072-1600.webp",
+       "srcSmall": "img/f072-800.webp",
+       "srcset": "img/f072-800.webp 800w, img/f072-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f074",
+       "key": "f074",
+       "label": "Gallery photo: Rain-darkened walkway with rope rail out to the lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Rain-darkened walkway with rope rail out to the lake",
+       "src": "img/f074-1600.webp",
+       "srcSmall": "img/f074-800.webp",
+       "srcset": "img/f074-800.webp 800w, img/f074-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f081",
+       "key": "f081",
+       "label": "Gallery photo: Long dock running out from a sandy shoreline under Spanish moss",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Long dock running out from a sandy shoreline under Spanish moss",
+       "src": "img/f081-1600.webp",
+       "srcSmall": "img/f081-800.webp",
+       "srcset": "img/f081-800.webp 800w, img/f081-1600.webp 946w",
+       "w": 946,
+       "h": 1918
+      },
+      {
+       "id": "gallery.item.f086",
+       "key": "f086",
+       "label": "Gallery photo: Walkway with wood railings from a sandy shore out to a lift",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Walkway with wood railings from a sandy shore out to a lift",
+       "src": "img/f086-1600.webp",
+       "srcSmall": "img/f086-800.webp",
+       "srcset": "img/f086-800.webp 800w, img/f086-1600.webp 946w",
+       "w": 946,
+       "h": 1082
+      },
+      {
+       "id": "gallery.item.g10",
+       "key": "g10",
+       "label": "Gallery photo: Dock across lily pads to a covered slip on a bright lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "walk",
+       "alt": "Dock across lily pads to a covered slip on a bright lake",
+       "src": "img/g10-1600.webp",
+       "srcSmall": "img/g10-800.webp",
+       "srcset": "img/g10-800.webp 800w, img/g10-1600.webp 1500w",
+       "w": 1500,
+       "h": 2000
+      },
+      {
+       "id": "gallery.item.f010",
+       "key": "f010",
+       "label": "Gallery photo: Upper deck stairs and landing on a new covered dock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Upper deck stairs and landing on a new covered dock",
+       "src": "img/f010-1600.webp",
+       "srcSmall": "img/f010-800.webp",
+       "srcset": "img/f010-800.webp 800w, img/f010-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f011",
+       "key": "f011",
+       "label": "Gallery photo: Covered dock with stairs up to an upper deck on a lakefront lawn",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Covered dock with stairs up to an upper deck on a lakefront lawn",
+       "src": "img/f011-1600.webp",
+       "srcSmall": "img/f011-800.webp",
+       "srcset": "img/f011-800.webp 800w, img/f011-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f057",
+       "key": "f057",
+       "label": "Gallery photo: Brick path leading to a dock walkway and gazebo by the lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Brick path leading to a dock walkway and gazebo by the lake",
+       "src": "img/f057-1600.webp",
+       "srcSmall": "img/f057-800.webp",
+       "srcset": "img/f057-800.webp 800w, img/f057-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f058",
+       "key": "f058",
+       "label": "Gallery photo: Railed walkway out to a gazebo on a green lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Railed walkway out to a gazebo on a green lake",
+       "src": "img/f058-1600.webp",
+       "srcSmall": "img/f058-800.webp",
+       "srcset": "img/f058-800.webp 800w, img/f058-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f059",
+       "key": "f059",
+       "label": "Gallery photo: Railed dock and gazebo seen from the shoreline",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Railed dock and gazebo seen from the shoreline",
+       "src": "img/f059-1600.webp",
+       "srcSmall": "img/f059-800.webp",
+       "srcset": "img/f059-800.webp 800w, img/f059-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f060",
+       "key": "f060",
+       "label": "Gallery photo: Inside the railed walkway approaching a lakeside gazebo",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Inside the railed walkway approaching a lakeside gazebo",
+       "src": "img/f060-1600.webp",
+       "srcSmall": "img/f060-800.webp",
+       "srcset": "img/f060-800.webp 800w, img/f060-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f061",
+       "key": "f061",
+       "label": "Gallery photo: Gazebo with benches and railings over the water",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Gazebo with benches and railings over the water",
+       "src": "img/f061-1600.webp",
+       "srcSmall": "img/f061-800.webp",
+       "srcset": "img/f061-800.webp 800w, img/f061-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f062",
+       "key": "f062",
+       "label": "Gallery photo: Long railed dock with a white-roof gazebo on a lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "deck",
+       "alt": "Long railed dock with a white-roof gazebo on a lake",
+       "src": "img/f062-1600.webp",
+       "srcSmall": "img/f062-800.webp",
+       "srcset": "img/f062-800.webp 800w, img/f062-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f007",
+       "key": "f007",
+       "label": "Gallery photo: New bulkhead cap running straight along the shoreline",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "New bulkhead cap running straight along the shoreline",
+       "src": "img/f007-1600.webp",
+       "srcSmall": "img/f007-800.webp",
+       "srcset": "img/f007-800.webp 800w, img/f007-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f008",
+       "key": "f008",
+       "label": "Gallery photo: Finished bulkhead holding a curved lakefront yard",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Finished bulkhead holding a curved lakefront yard",
+       "src": "img/f008-1600.webp",
+       "srcSmall": "img/f008-800.webp",
+       "srcset": "img/f008-800.webp 800w, img/f008-1600.webp 1440w",
+       "w": 1440,
+       "h": 1800
+      },
+      {
+       "id": "gallery.item.f027",
+       "key": "f027",
+       "label": "Gallery photo: New bulkhead and backfill with a dock running out beside it",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "New bulkhead and backfill with a dock running out beside it",
+       "src": "img/f027-1600.webp",
+       "srcSmall": "img/f027-800.webp",
+       "srcset": "img/f027-800.webp 800w, img/f027-1600.webp 946w",
+       "w": 946,
+       "h": 946
+      },
+      {
+       "id": "gallery.item.f028",
+       "key": "f028",
+       "label": "Gallery photo: Seawall along the shore behind a new walkway and dock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Seawall along the shore behind a new walkway and dock",
+       "src": "img/f028-1600.webp",
+       "srcSmall": "img/f028-800.webp",
+       "srcset": "img/f028-800.webp 800w, img/f028-1600.webp 946w",
+       "w": 946,
+       "h": 762
+      },
+      {
+       "id": "gallery.item.f063",
+       "key": "f063",
+       "label": "Gallery photo: Freshly built bulkhead with clean sand backfill along a canal",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Freshly built bulkhead with clean sand backfill along a canal",
+       "src": "img/f063-1600.webp",
+       "srcSmall": "img/f063-800.webp",
+       "srcset": "img/f063-800.webp 800w, img/f063-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f064",
+       "key": "f064",
+       "label": "Gallery photo: Corner of a new bulkhead with sand backfill and steps",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Corner of a new bulkhead with sand backfill and steps",
+       "src": "img/f064-1600.webp",
+       "srcSmall": "img/f064-800.webp",
+       "srcset": "img/f064-800.webp 800w, img/f064-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f065",
+       "key": "f065",
+       "label": "Gallery photo: Sand-filled yard behind a new bulkhead wall",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Sand-filled yard behind a new bulkhead wall",
+       "src": "img/f065-1600.webp",
+       "srcSmall": "img/f065-800.webp",
+       "srcset": "img/f065-800.webp 800w, img/f065-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f067",
+       "key": "f067",
+       "label": "Gallery photo: Long new bulkhead with level sand backfill",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Long new bulkhead with level sand backfill",
+       "src": "img/f067-1600.webp",
+       "srcSmall": "img/f067-800.webp",
+       "srcset": "img/f067-800.webp 800w, img/f067-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f068",
+       "key": "f068",
+       "label": "Gallery photo: Finished bulkhead behind water plants along a lakeshore",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Finished bulkhead behind water plants along a lakeshore",
+       "src": "img/f068-1600.webp",
+       "srcSmall": "img/f068-800.webp",
+       "srcset": "img/f068-800.webp 800w, img/f068-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f069",
+       "key": "f069",
+       "label": "Gallery photo: Bulkhead and walkway along a wooded shoreline",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Bulkhead and walkway along a wooded shoreline",
+       "src": "img/f069-1600.webp",
+       "srcSmall": "img/f069-800.webp",
+       "srcset": "img/f069-800.webp 800w, img/f069-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.f082",
+       "key": "f082",
+       "label": "Gallery photo: Long bulkhead and dock along a lakefront yard",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "bulk",
+       "alt": "Long bulkhead and dock along a lakefront yard",
+       "src": "img/f082-1600.webp",
+       "srcSmall": "img/f082-800.webp",
+       "srcset": "img/f082-800.webp 800w, img/f082-1600.webp 946w",
+       "w": 946,
+       "h": 946
+      },
+      {
+       "id": "gallery.item.f004",
+       "key": "f004",
+       "label": "Gallery photo: Boathouse roof framing going up over a new dock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Boathouse roof framing going up over a new dock",
+       "src": "img/f004-1600.webp",
+       "srcSmall": "img/f004-800.webp",
+       "srcset": "img/f004-800.webp 800w, img/f004-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f005",
+       "key": "f005",
+       "label": "Gallery photo: Rafters set on a new covered dock before the roof goes on",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Rafters set on a new covered dock before the roof goes on",
+       "src": "img/f005-1600.webp",
+       "srcSmall": "img/f005-800.webp",
+       "srcset": "img/f005-800.webp 800w, img/f005-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f006",
+       "key": "f006",
+       "label": "Gallery photo: Roof framing casting shadows across a new deck",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Roof framing casting shadows across a new deck",
+       "src": "img/f006-1600.webp",
+       "srcSmall": "img/f006-800.webp",
+       "srcset": "img/f006-800.webp 800w, img/f006-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f014",
+       "key": "f014",
+       "label": "Gallery photo: Work barge with a crane setting pilings along a palm-lined canal",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Work barge with a crane setting pilings along a palm-lined canal",
+       "src": "img/f014-1600.webp",
+       "srcSmall": "img/f014-800.webp",
+       "srcset": "img/f014-800.webp 800w, img/f014-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f016",
+       "key": "f016",
+       "label": "Gallery photo: Framing an upper deck and stairs on a covered dock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Framing an upper deck and stairs on a covered dock",
+       "src": "img/f016-1600.webp",
+       "srcSmall": "img/f016-800.webp",
+       "srcset": "img/f016-800.webp 800w, img/f016-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f029",
+       "key": "f029",
+       "label": "Gallery photo: Metal roof panels staged on a new covered dock",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Metal roof panels staged on a new covered dock",
+       "src": "img/f029-1600.webp",
+       "srcSmall": "img/f029-800.webp",
+       "srcset": "img/f029-800.webp 800w, img/f029-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f030",
+       "key": "f030",
+       "label": "Gallery photo: Roofing panels staged beside a new walkway and boathouse",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Roofing panels staged beside a new walkway and boathouse",
+       "src": "img/f030-1600.webp",
+       "srcSmall": "img/f030-800.webp",
+       "srcset": "img/f030-800.webp 800w, img/f030-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "gallery.item.f056",
+       "key": "f056",
+       "label": "Gallery photo: Looking up at the framing of a hip-roof boathouse",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Looking up at the framing of a hip-roof boathouse",
+       "src": "img/f056-1600.webp",
+       "srcSmall": "img/f056-800.webp",
+       "srcset": "img/f056-800.webp 800w, img/f056-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "gallery.item.g02",
+       "key": "g02",
+       "label": "Gallery photo: Crew on the work barge setting pilings in the lake",
+       "page": "gallery.html",
+       "kind": "list",
+       "listId": "gallery",
+       "cat": "build",
+       "alt": "Crew on the work barge setting pilings in the lake",
+       "src": "img/g02-1600.webp",
+       "srcSmall": "img/g02-800.webp",
+       "srcset": "img/g02-800.webp 800w, img/g02-1600.webp 1500w",
+       "w": 1500,
+       "h": 2000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "services",
+   "heading": "These are the photos on the Services overview page",
+   "page": "services.html",
+   "groups": [
+    {
+     "id": "services.hero",
+     "heading": "Services overview top photo",
+     "help": "This photo sits in the framed slip at the top of the Services page.",
+     "kind": "singles",
+     "page": "services.html",
+     "slots": [
+      {
+       "id": "services.hero",
+       "key": "f095",
+       "label": "Services overview page: photo in the framed slip at the top",
+       "page": "services.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Covered slip with boat lift beside a new wood dock on a cloudy day",
+       "src": "img/f095-1600.webp",
+       "srcSmall": "img/f095-800.webp",
+       "srcset": "img/f095-800.webp 800w, img/f095-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "services.cards",
+     "heading": "Services overview service cards",
+     "help": "These photos sit on the five service cards on the Services page.",
+     "kind": "singles",
+     "page": "services.html",
+     "slots": [
+      {
+       "id": "services.card.docks-boathouses",
+       "key": "f040",
+       "label": "Services page card: Docks & Boathouses",
+       "page": "services.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Dark metal roof boathouse at the end of a fresh pine walkway under blue sky",
+       "src": "img/f040-1600.webp",
+       "srcSmall": "img/f040-800.webp",
+       "srcset": "img/f040-800.webp 800w, img/f040-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "services.card.boat-lifts",
+       "key": "f094",
+       "label": "Services page card: Boat Lifts",
+       "page": "services.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "lifts",
+       "alt": "Lift cradle and bunks in the slip of a new covered dock",
+       "src": "img/f094-1600.webp",
+       "srcSmall": "img/f094-800.webp",
+       "srcset": "img/f094-800.webp 800w, img/f094-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "services.card.bulkheads-seawalls",
+       "key": "f063",
+       "label": "Services page card: Bulkheads & Seawalls",
+       "page": "services.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "bulk",
+       "alt": "Freshly built bulkhead with clean sand backfill along a canal",
+       "src": "img/f063-1600.webp",
+       "srcSmall": "img/f063-800.webp",
+       "srcset": "img/f063-800.webp 800w, img/f063-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "services.card.walkways-boardwalks",
+       "key": "f037",
+       "label": "Services page card: Walkways & Boardwalks",
+       "page": "services.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Straight pine boardwalk running through dense woods",
+       "src": "img/f037-1600.webp",
+       "srcSmall": "img/f037-800.webp",
+       "srcset": "img/f037-800.webp 800w, img/f037-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "services.card.rebuilds-repairs",
+       "key": "f071",
+       "label": "Services page card: Rebuilds, Redecks & Tear-Outs",
+       "page": "services.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Rain-wet deck under a new covered boathouse looking out over the lake",
+       "src": "img/f071-1600.webp",
+       "srcSmall": "img/f071-800.webp",
+       "srcset": "img/f071-800.webp 800w, img/f071-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service.docks-boathouses",
+   "heading": "These are the photos on the Docks & Boathouses page",
+   "page": "services/docks-boathouses.html",
+   "groups": [
+    {
+     "id": "service.docks-boathouses.hero",
+     "heading": "Docks & Boathouses page top photo",
+     "help": "This photo sits in the framed slip at the top of the Docks & Boathouses page.",
+     "kind": "singles",
+     "page": "services/docks-boathouses.html",
+     "slots": [
+      {
+       "id": "service.docks-boathouses.hero",
+       "key": "f093",
+       "label": "Docks & Boathouses page top photo",
+       "page": "services/docks-boathouses.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Pine walkway with pilings leading to a dark-roof boathouse under moss-draped oaks",
+       "src": "img/f093-1600.webp",
+       "srcSmall": "img/f093-800.webp",
+       "srcset": "img/f093-800.webp 800w, img/f093-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "service.docks-boathouses.feature",
+     "heading": "Docks & Boathouses page feature photo",
+     "help": "This photo sits beside \u201cWhen to call us\u201d on the Docks & Boathouses page.",
+     "kind": "singles",
+     "page": "services/docks-boathouses.html",
+     "slots": [
+      {
+       "id": "service.docks-boathouses.feature",
+       "key": "f040",
+       "label": "Docks & Boathouses page feature photo next to \u201cWhen to call us\u201d",
+       "page": "services/docks-boathouses.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Dark metal roof boathouse at the end of a fresh pine walkway under blue sky",
+       "src": "img/f040-1600.webp",
+       "srcSmall": "img/f040-800.webp",
+       "srcset": "img/f040-800.webp 800w, img/f040-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "service.docks-boathouses.recent",
+     "heading": "Docks & Boathouses page recent work photos",
+     "help": "These photos appear in the \u201cRecent work\u201d row on the Docks & Boathouses page.",
+     "kind": "list",
+     "listId": "service.docks-boathouses.recent",
+     "page": "services/docks-boathouses.html",
+     "allowAdd": true,
+     "slots": [
+      {
+       "id": "service.docks-boathouses.recent.0",
+       "key": "f003",
+       "label": "Docks & Boathouses recent work photo 1 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Covered boat slip with a metal roof at the end of a new dock on open lake water",
+       "src": "img/f003-1600.webp",
+       "srcSmall": "img/f003-800.webp",
+       "srcset": "img/f003-800.webp 800w, img/f003-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.docks-boathouses.recent.1",
+       "key": "f013",
+       "label": "Docks & Boathouses recent work photo 2 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Pressure-treated covered boathouse frame with heavy timber posts over the water",
+       "src": "img/f013-1600.webp",
+       "srcSmall": "img/f013-800.webp",
+       "srcset": "img/f013-800.webp 800w, img/f013-1600.webp 1440w",
+       "w": 1440,
+       "h": 1440
+      },
+      {
+       "id": "service.docks-boathouses.recent.2",
+       "key": "f015",
+       "label": "Docks & Boathouses recent work photo 3 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Under the roof of a new covered dock looking out over a calm lake at sunset",
+       "src": "img/f015-1600.webp",
+       "srcSmall": "img/f015-800.webp",
+       "srcset": "img/f015-800.webp 800w, img/f015-1600.webp 1536w",
+       "w": 1536,
+       "h": 2037
+      },
+      {
+       "id": "service.docks-boathouses.recent.3",
+       "key": "f017",
+       "label": "Docks & Boathouses recent work photo 4 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Two-level covered dock with metal roofs and a walkway out to open water",
+       "src": "img/f017-1600.webp",
+       "srcSmall": "img/f017-800.webp",
+       "srcset": "img/f017-800.webp 800w, img/f017-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.docks-boathouses.recent.4",
+       "key": "f031",
+       "label": "Docks & Boathouses recent work photo 5 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Hip-roof boathouse ceiling with exposed rafters and metal roofing over a new deck",
+       "src": "img/f031-1600.webp",
+       "srcSmall": "img/f031-800.webp",
+       "srcset": "img/f031-800.webp 800w, img/f031-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.docks-boathouses.recent.5",
+       "key": "f034",
+       "label": "Docks & Boathouses recent work photo 6 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Covered dock platform with a walkway leading back through the trees to shore",
+       "src": "img/f034-1600.webp",
+       "srcSmall": "img/f034-800.webp",
+       "srcset": "img/f034-800.webp 800w, img/f034-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.docks-boathouses.recent.6",
+       "key": "f041",
+       "label": "Docks & Boathouses recent work photo 7 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Wide covered platform with the walkway continuing out past the boathouse",
+       "src": "img/f041-1600.webp",
+       "srcSmall": "img/f041-800.webp",
+       "srcset": "img/f041-800.webp 800w, img/f041-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.docks-boathouses.recent.7",
+       "key": "f051",
+       "label": "Docks & Boathouses recent work photo 8 of 8",
+       "page": "services/docks-boathouses.html",
+       "kind": "list",
+       "listId": "service.docks-boathouses.recent",
+       "cat": "covered",
+       "alt": "Boathouse with a white metal hip roof and steps down from the walkway to the water",
+       "src": "img/f051-1600.webp",
+       "srcSmall": "img/f051-800.webp",
+       "srcset": "img/f051-800.webp 800w, img/f051-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service.boat-lifts",
+   "heading": "These are the photos on the Boat Lifts page",
+   "page": "services/boat-lifts.html",
+   "groups": [
+    {
+     "id": "service.boat-lifts.hero",
+     "heading": "Boat Lifts page top photo",
+     "help": "This photo sits in the framed slip at the top of the Boat Lifts page.",
+     "kind": "singles",
+     "page": "services/boat-lifts.html",
+     "slots": [
+      {
+       "id": "service.boat-lifts.hero",
+       "key": "f083",
+       "label": "Boat Lifts page top photo",
+       "page": "services/boat-lifts.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "lifts",
+       "alt": "Boat lift cradle in an empty covered slip, seen from the walkway",
+       "src": "img/f083-1600.webp",
+       "srcSmall": "img/f083-800.webp",
+       "srcset": "img/f083-800.webp 800w, img/f083-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      }
+     ]
+    },
+    {
+     "id": "service.boat-lifts.feature",
+     "heading": "Boat Lifts page feature photo",
+     "help": "This photo sits beside \u201cWhen to call us\u201d on the Boat Lifts page.",
+     "kind": "singles",
+     "page": "services/boat-lifts.html",
+     "slots": [
+      {
+       "id": "service.boat-lifts.feature",
+       "key": "f094",
+       "label": "Boat Lifts page feature photo next to \u201cWhen to call us\u201d",
+       "page": "services/boat-lifts.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "lifts",
+       "alt": "Lift cradle and bunks in the slip of a new covered dock",
+       "src": "img/f094-1600.webp",
+       "srcSmall": "img/f094-800.webp",
+       "srcset": "img/f094-800.webp 800w, img/f094-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "service.boat-lifts.recent",
+     "heading": "Boat Lifts page recent work photos",
+     "help": "These photos appear in the \u201cRecent work\u201d row on the Boat Lifts page.",
+     "kind": "list",
+     "listId": "service.boat-lifts.recent",
+     "page": "services/boat-lifts.html",
+     "allowAdd": true,
+     "slots": [
+      {
+       "id": "service.boat-lifts.recent.0",
+       "key": "f002",
+       "label": "Boat Lifts recent work photo 1 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Inside a covered slip: lift cradle bunks hanging over the water",
+       "src": "img/f002-1600.webp",
+       "srcSmall": "img/f002-800.webp",
+       "srcset": "img/f002-800.webp 800w, img/f002-1600.webp 1440w",
+       "w": 1440,
+       "h": 1440
+      },
+      {
+       "id": "service.boat-lifts.recent.1",
+       "key": "f012",
+       "label": "Boat Lifts recent work photo 2 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Boat raised on a lift inside a new covered slip",
+       "src": "img/f012-1600.webp",
+       "srcSmall": "img/f012-800.webp",
+       "srcset": "img/f012-800.webp 800w, img/f012-1600.webp 1440w",
+       "w": 1440,
+       "h": 1440
+      },
+      {
+       "id": "service.boat-lifts.recent.2",
+       "key": "f084",
+       "label": "Boat Lifts recent work photo 3 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Covered slip with lift beams and cables over clear water",
+       "src": "img/f084-1600.webp",
+       "srcSmall": "img/f084-800.webp",
+       "srcset": "img/f084-800.webp 800w, img/f084-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "service.boat-lifts.recent.3",
+       "key": "f089",
+       "label": "Boat Lifts recent work photo 4 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Covered slip and lift on a lake dock with a deck alongside",
+       "src": "img/f089-800.webp",
+       "srcSmall": "img/f089-800.webp",
+       "srcset": "img/f089-800.webp 640w",
+       "w": 640,
+       "h": 853
+      },
+      {
+       "id": "service.boat-lifts.recent.4",
+       "key": "f096",
+       "label": "Boat Lifts recent work photo 5 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Covered slip with lift equipment and a wood walkway beside it",
+       "src": "img/f096-1600.webp",
+       "srcSmall": "img/f096-800.webp",
+       "srcset": "img/f096-800.webp 800w, img/f096-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.boat-lifts.recent.5",
+       "key": "g01",
+       "label": "Boat Lifts recent work photo 6 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Walkway between two covered boat slips with lift cradles",
+       "src": "img/g01-1600.webp",
+       "srcSmall": "img/g01-800.webp",
+       "srcset": "img/g01-800.webp 800w, img/g01-1600.webp 1500w",
+       "w": 1500,
+       "h": 2000
+      },
+      {
+       "id": "service.boat-lifts.recent.6",
+       "key": "g03",
+       "label": "Boat Lifts recent work photo 7 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Lift cradle bunks in a covered slip next to a wood dock",
+       "src": "img/g03-1600.webp",
+       "srcSmall": "img/g03-800.webp",
+       "srcset": "img/g03-800.webp 800w, img/g03-1600.webp 1600w",
+       "w": 1600,
+       "h": 1200
+      },
+      {
+       "id": "service.boat-lifts.recent.7",
+       "key": "g04",
+       "label": "Boat Lifts recent work photo 8 of 8",
+       "page": "services/boat-lifts.html",
+       "kind": "list",
+       "listId": "service.boat-lifts.recent",
+       "cat": "lifts",
+       "alt": "Covered lift with a metal roof, jet skis and a grated non-wood walkway",
+       "src": "img/g04-1600.webp",
+       "srcSmall": "img/g04-800.webp",
+       "srcset": "img/g04-800.webp 800w, img/g04-1600.webp 1600w",
+       "w": 1600,
+       "h": 1600
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service.bulkheads-seawalls",
+   "heading": "These are the photos on the Bulkheads & Seawalls page",
+   "page": "services/bulkheads-seawalls.html",
+   "groups": [
+    {
+     "id": "service.bulkheads-seawalls.hero",
+     "heading": "Bulkheads & Seawalls page top photo",
+     "help": "This photo sits in the framed slip at the top of the Bulkheads & Seawalls page.",
+     "kind": "singles",
+     "page": "services/bulkheads-seawalls.html",
+     "slots": [
+      {
+       "id": "service.bulkheads-seawalls.hero",
+       "key": "f067",
+       "label": "Bulkheads & Seawalls page top photo",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "bulk",
+       "alt": "Long new bulkhead with level sand backfill",
+       "src": "img/f067-1600.webp",
+       "srcSmall": "img/f067-800.webp",
+       "srcset": "img/f067-800.webp 800w, img/f067-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      }
+     ]
+    },
+    {
+     "id": "service.bulkheads-seawalls.feature",
+     "heading": "Bulkheads & Seawalls page feature photo",
+     "help": "This photo sits beside \u201cWhen to call us\u201d on the Bulkheads & Seawalls page.",
+     "kind": "singles",
+     "page": "services/bulkheads-seawalls.html",
+     "slots": [
+      {
+       "id": "service.bulkheads-seawalls.feature",
+       "key": "f063",
+       "label": "Bulkheads & Seawalls page feature photo next to \u201cWhen to call us\u201d",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "bulk",
+       "alt": "Freshly built bulkhead with clean sand backfill along a canal",
+       "src": "img/f063-1600.webp",
+       "srcSmall": "img/f063-800.webp",
+       "srcset": "img/f063-800.webp 800w, img/f063-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      }
+     ]
+    },
+    {
+     "id": "service.bulkheads-seawalls.recent",
+     "heading": "Bulkheads & Seawalls page recent work photos",
+     "help": "These photos appear in the \u201cRecent work\u201d row on the Bulkheads & Seawalls page.",
+     "kind": "list",
+     "listId": "service.bulkheads-seawalls.recent",
+     "page": "services/bulkheads-seawalls.html",
+     "allowAdd": true,
+     "slots": [
+      {
+       "id": "service.bulkheads-seawalls.recent.0",
+       "key": "f007",
+       "label": "Bulkheads & Seawalls recent work photo 1 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "New bulkhead cap running straight along the shoreline",
+       "src": "img/f007-1600.webp",
+       "srcSmall": "img/f007-800.webp",
+       "srcset": "img/f007-800.webp 800w, img/f007-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.bulkheads-seawalls.recent.1",
+       "key": "f008",
+       "label": "Bulkheads & Seawalls recent work photo 2 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "Finished bulkhead holding a curved lakefront yard",
+       "src": "img/f008-1600.webp",
+       "srcSmall": "img/f008-800.webp",
+       "srcset": "img/f008-800.webp 800w, img/f008-1600.webp 1440w",
+       "w": 1440,
+       "h": 1800
+      },
+      {
+       "id": "service.bulkheads-seawalls.recent.2",
+       "key": "f027",
+       "label": "Bulkheads & Seawalls recent work photo 3 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "New bulkhead and backfill with a dock running out beside it",
+       "src": "img/f027-1600.webp",
+       "srcSmall": "img/f027-800.webp",
+       "srcset": "img/f027-800.webp 800w, img/f027-1600.webp 946w",
+       "w": 946,
+       "h": 946
+      },
+      {
+       "id": "service.bulkheads-seawalls.recent.3",
+       "key": "f028",
+       "label": "Bulkheads & Seawalls recent work photo 4 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "Seawall along the shore behind a new walkway and dock",
+       "src": "img/f028-1600.webp",
+       "srcSmall": "img/f028-800.webp",
+       "srcset": "img/f028-800.webp 800w, img/f028-1600.webp 946w",
+       "w": 946,
+       "h": 762
+      },
+      {
+       "id": "service.bulkheads-seawalls.recent.4",
+       "key": "f064",
+       "label": "Bulkheads & Seawalls recent work photo 5 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "Corner of a new bulkhead with sand backfill and steps",
+       "src": "img/f064-1600.webp",
+       "srcSmall": "img/f064-800.webp",
+       "srcset": "img/f064-800.webp 800w, img/f064-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "service.bulkheads-seawalls.recent.5",
+       "key": "f065",
+       "label": "Bulkheads & Seawalls recent work photo 6 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "Sand-filled yard behind a new bulkhead wall",
+       "src": "img/f065-1600.webp",
+       "srcSmall": "img/f065-800.webp",
+       "srcset": "img/f065-800.webp 800w, img/f065-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "service.bulkheads-seawalls.recent.6",
+       "key": "f068",
+       "label": "Bulkheads & Seawalls recent work photo 7 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "Finished bulkhead behind water plants along a lakeshore",
+       "src": "img/f068-1600.webp",
+       "srcSmall": "img/f068-800.webp",
+       "srcset": "img/f068-800.webp 800w, img/f068-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "service.bulkheads-seawalls.recent.7",
+       "key": "f069",
+       "label": "Bulkheads & Seawalls recent work photo 8 of 8",
+       "page": "services/bulkheads-seawalls.html",
+       "kind": "list",
+       "listId": "service.bulkheads-seawalls.recent",
+       "cat": "bulk",
+       "alt": "Bulkhead and walkway along a wooded shoreline",
+       "src": "img/f069-1600.webp",
+       "srcSmall": "img/f069-800.webp",
+       "srcset": "img/f069-800.webp 800w, img/f069-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service.walkways-boardwalks",
+   "heading": "These are the photos on the Walkways & Boardwalks page",
+   "page": "services/walkways-boardwalks.html",
+   "groups": [
+    {
+     "id": "service.walkways-boardwalks.hero",
+     "heading": "Walkways & Boardwalks page top photo",
+     "help": "This photo sits in the framed slip at the top of the Walkways & Boardwalks page.",
+     "kind": "singles",
+     "page": "services/walkways-boardwalks.html",
+     "slots": [
+      {
+       "id": "service.walkways-boardwalks.hero",
+       "key": "f032",
+       "label": "Walkways & Boardwalks page top photo",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Pine boardwalk winding through a shaded Florida hammock",
+       "src": "img/f032-1600.webp",
+       "srcSmall": "img/f032-800.webp",
+       "srcset": "img/f032-800.webp 800w, img/f032-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "service.walkways-boardwalks.feature",
+     "heading": "Walkways & Boardwalks page feature photo",
+     "help": "This photo sits beside \u201cWhen to call us\u201d on the Walkways & Boardwalks page.",
+     "kind": "singles",
+     "page": "services/walkways-boardwalks.html",
+     "slots": [
+      {
+       "id": "service.walkways-boardwalks.feature",
+       "key": "f037",
+       "label": "Walkways & Boardwalks page feature photo next to \u201cWhen to call us\u201d",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Straight pine boardwalk running through dense woods",
+       "src": "img/f037-1600.webp",
+       "srcSmall": "img/f037-800.webp",
+       "srcset": "img/f037-800.webp 800w, img/f037-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "service.walkways-boardwalks.recent",
+     "heading": "Walkways & Boardwalks page recent work photos",
+     "help": "These photos appear in the \u201cRecent work\u201d row on the Walkways & Boardwalks page.",
+     "kind": "list",
+     "listId": "service.walkways-boardwalks.recent",
+     "page": "services/walkways-boardwalks.html",
+     "allowAdd": true,
+     "slots": [
+      {
+       "id": "service.walkways-boardwalks.recent.0",
+       "key": "f033",
+       "label": "Walkways & Boardwalks recent work photo 1 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "Long dock across lily pads to a covered boathouse",
+       "src": "img/f033-1600.webp",
+       "srcSmall": "img/f033-800.webp",
+       "srcset": "img/f033-800.webp 800w, img/f033-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.walkways-boardwalks.recent.1",
+       "key": "f035",
+       "label": "Walkways & Boardwalks recent work photo 2 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "Elevated boardwalk curving through palmettos and swamp",
+       "src": "img/f035-1600.webp",
+       "srcSmall": "img/f035-800.webp",
+       "srcset": "img/f035-800.webp 800w, img/f035-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.walkways-boardwalks.recent.2",
+       "key": "f036",
+       "label": "Walkways & Boardwalks recent work photo 3 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "New boardwalk crossing low wetland ground into the woods",
+       "src": "img/f036-1600.webp",
+       "srcSmall": "img/f036-800.webp",
+       "srcset": "img/f036-800.webp 800w, img/f036-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.walkways-boardwalks.recent.3",
+       "key": "f038",
+       "label": "Walkways & Boardwalks recent work photo 4 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "Boardwalk path through tall trees to the water",
+       "src": "img/f038-1600.webp",
+       "srcSmall": "img/f038-800.webp",
+       "srcset": "img/f038-800.webp 800w, img/f038-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.walkways-boardwalks.recent.4",
+       "key": "f042",
+       "label": "Walkways & Boardwalks recent work photo 5 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "Long new dock running straight out over dark water",
+       "src": "img/f042-1600.webp",
+       "srcSmall": "img/f042-800.webp",
+       "srcset": "img/f042-800.webp 800w, img/f042-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.walkways-boardwalks.recent.5",
+       "key": "f043",
+       "label": "Walkways & Boardwalks recent work photo 6 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "Long dock reaching out past cypress trees and Spanish moss",
+       "src": "img/f043-1600.webp",
+       "srcSmall": "img/f043-800.webp",
+       "srcset": "img/f043-800.webp 800w, img/f043-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.walkways-boardwalks.recent.6",
+       "key": "f072",
+       "label": "Walkways & Boardwalks recent work photo 7 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "Walkway with rope rail on posts stretching out over gray water",
+       "src": "img/f072-1600.webp",
+       "srcSmall": "img/f072-800.webp",
+       "srcset": "img/f072-800.webp 800w, img/f072-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.walkways-boardwalks.recent.7",
+       "key": "f074",
+       "label": "Walkways & Boardwalks recent work photo 8 of 8",
+       "page": "services/walkways-boardwalks.html",
+       "kind": "list",
+       "listId": "service.walkways-boardwalks.recent",
+       "cat": "walk",
+       "alt": "Rain-darkened walkway with rope rail out to the lake",
+       "src": "img/f074-1600.webp",
+       "srcSmall": "img/f074-800.webp",
+       "srcset": "img/f074-800.webp 800w, img/f074-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service.rebuilds-repairs",
+   "heading": "These are the photos on the Rebuilds, Redecks & Tear-Outs page",
+   "page": "services/rebuilds-repairs.html",
+   "groups": [
+    {
+     "id": "service.rebuilds-repairs.hero",
+     "heading": "Rebuilds, Redecks & Tear-Outs page top photo",
+     "help": "This photo sits in the framed slip at the top of the Rebuilds, Redecks & Tear-Outs page.",
+     "kind": "singles",
+     "page": "services/rebuilds-repairs.html",
+     "slots": [
+      {
+       "id": "service.rebuilds-repairs.hero",
+       "key": "f092",
+       "label": "Rebuilds, Redecks & Tear-Outs page top photo",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Large open deck with a covered boathouse on dark tannic water",
+       "src": "img/f092-1600.webp",
+       "srcSmall": "img/f092-800.webp",
+       "srcset": "img/f092-800.webp 800w, img/f092-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "service.rebuilds-repairs.feature",
+     "heading": "Rebuilds, Redecks & Tear-Outs page feature photo",
+     "help": "This photo sits beside \u201cWhen to call us\u201d on the Rebuilds, Redecks & Tear-Outs page.",
+     "kind": "singles",
+     "page": "services/rebuilds-repairs.html",
+     "slots": [
+      {
+       "id": "service.rebuilds-repairs.feature",
+       "key": "f071",
+       "label": "Rebuilds, Redecks & Tear-Outs page feature photo next to \u201cWhen to call us\u201d",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Rain-wet deck under a new covered boathouse looking out over the lake",
+       "src": "img/f071-1600.webp",
+       "srcSmall": "img/f071-800.webp",
+       "srcset": "img/f071-800.webp 800w, img/f071-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "service.rebuilds-repairs.recent",
+     "heading": "Rebuilds, Redecks & Tear-Outs page recent work photos",
+     "help": "These photos appear in the \u201cRecent work\u201d row on the Rebuilds, Redecks & Tear-Outs page.",
+     "kind": "list",
+     "listId": "service.rebuilds-repairs.recent",
+     "page": "services/rebuilds-repairs.html",
+     "allowAdd": true,
+     "slots": [
+      {
+       "id": "service.rebuilds-repairs.recent.0",
+       "key": "f072",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 1 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "walk",
+       "alt": "Walkway with rope rail on posts stretching out over gray water",
+       "src": "img/f072-1600.webp",
+       "srcSmall": "img/f072-800.webp",
+       "srcset": "img/f072-800.webp 800w, img/f072-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.rebuilds-repairs.recent.1",
+       "key": "f074",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 2 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "walk",
+       "alt": "Rain-darkened walkway with rope rail out to the lake",
+       "src": "img/f074-1600.webp",
+       "srcSmall": "img/f074-800.webp",
+       "srcset": "img/f074-800.webp 800w, img/f074-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.rebuilds-repairs.recent.2",
+       "key": "f010",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 3 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "deck",
+       "alt": "Upper deck stairs and landing on a new covered dock",
+       "src": "img/f010-1600.webp",
+       "srcSmall": "img/f010-800.webp",
+       "srcset": "img/f010-800.webp 800w, img/f010-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.rebuilds-repairs.recent.3",
+       "key": "f016",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 4 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "build",
+       "alt": "Framing an upper deck and stairs on a covered dock",
+       "src": "img/f016-1600.webp",
+       "srcSmall": "img/f016-800.webp",
+       "srcset": "img/f016-800.webp 800w, img/f016-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.rebuilds-repairs.recent.4",
+       "key": "f004",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 5 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "build",
+       "alt": "Boathouse roof framing going up over a new dock",
+       "src": "img/f004-1600.webp",
+       "srcSmall": "img/f004-800.webp",
+       "srcset": "img/f004-800.webp 800w, img/f004-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.rebuilds-repairs.recent.5",
+       "key": "f005",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 6 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "build",
+       "alt": "Rafters set on a new covered dock before the roof goes on",
+       "src": "img/f005-1600.webp",
+       "srcSmall": "img/f005-800.webp",
+       "srcset": "img/f005-800.webp 800w, img/f005-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      },
+      {
+       "id": "service.rebuilds-repairs.recent.6",
+       "key": "f056",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 7 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "build",
+       "alt": "Looking up at the framing of a hip-roof boathouse",
+       "src": "img/f056-1600.webp",
+       "srcSmall": "img/f056-800.webp",
+       "srcset": "img/f056-800.webp 800w, img/f056-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "service.rebuilds-repairs.recent.7",
+       "key": "f017",
+       "label": "Rebuilds, Redecks & Tear-Outs recent work photo 8 of 8",
+       "page": "services/rebuilds-repairs.html",
+       "kind": "list",
+       "listId": "service.rebuilds-repairs.recent",
+       "cat": "covered",
+       "alt": "Two-level covered dock with metal roofs and a walkway out to open water",
+       "src": "img/f017-1600.webp",
+       "srcSmall": "img/f017-800.webp",
+       "srcset": "img/f017-800.webp 800w, img/f017-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "about",
+   "heading": "These are the photos on the About page",
+   "page": "about.html",
+   "groups": [
+    {
+     "id": "about.hero",
+     "heading": "About page top photo",
+     "help": "This photo sits in the framed slip at the top of the About page.",
+     "kind": "singles",
+     "page": "about.html",
+     "slots": [
+      {
+       "id": "about.hero",
+       "key": "p01",
+       "label": "About page: photo in the framed slip at the top",
+       "page": "about.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Screened boathouse with a metal roof beneath a moss-draped cypress on the lake",
+       "src": "img/p01-800.webp",
+       "srcSmall": "img/p01-800.webp",
+       "srcset": "img/p01-800.webp 720w",
+       "w": 720,
+       "h": 720
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reviews",
+   "heading": "These are the photos on the Reviews page",
+   "page": "reviews.html",
+   "groups": [
+    {
+     "id": "reviews.hero",
+     "heading": "Reviews page top photo",
+     "help": "This photo sits in the framed slip at the top of the Reviews page.",
+     "kind": "singles",
+     "page": "reviews.html",
+     "slots": [
+      {
+       "id": "reviews.hero",
+       "key": "f092",
+       "label": "Reviews page: photo in the framed slip at the top",
+       "page": "reviews.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Large open deck with a covered boathouse on dark tannic water",
+       "src": "img/f092-1600.webp",
+       "srcSmall": "img/f092-800.webp",
+       "srcset": "img/f092-800.webp 800w, img/f092-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "areas",
+   "heading": "These are the photos on the Service area page",
+   "page": "areas.html",
+   "groups": [
+    {
+     "id": "areas.hero",
+     "heading": "Service area page top photo",
+     "help": "This photo sits in the framed slip at the top of the Service area page.",
+     "kind": "singles",
+     "page": "areas.html",
+     "slots": [
+      {
+       "id": "areas.hero",
+       "key": "f043",
+       "label": "Service area page: photo in the framed slip at the top",
+       "page": "areas.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Long dock reaching out past cypress trees and Spanish moss",
+       "src": "img/f043-1600.webp",
+       "srcSmall": "img/f043-800.webp",
+       "srcset": "img/f043-800.webp 800w, img/f043-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    },
+    {
+     "id": "areas.cards",
+     "heading": "Service area county photos",
+     "help": "These photos sit beside each county write-up on the Service area page.",
+     "kind": "singles",
+     "page": "areas.html",
+     "slots": [
+      {
+       "id": "areas.clay",
+       "key": "f063",
+       "label": "Service area photo: Keystone Heights & Clay County",
+       "page": "areas.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "bulk",
+       "alt": "Freshly built bulkhead with clean sand backfill along a canal",
+       "src": "img/f063-1600.webp",
+       "srcSmall": "img/f063-800.webp",
+       "srcset": "img/f063-800.webp 800w, img/f063-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "areas.bradford",
+       "key": "f045",
+       "label": "Service area photo: Starke, Hampton & Bradford County",
+       "page": "areas.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Waterfront boathouse with an enclosed room standing over the water",
+       "src": "img/f045-1600.webp",
+       "srcSmall": "img/f045-800.webp",
+       "srcset": "img/f045-800.webp 800w, img/f045-1600.webp 946w",
+       "w": 946,
+       "h": 950
+      },
+      {
+       "id": "areas.alachua",
+       "key": "f051",
+       "label": "Service area photo: Waldo & Alachua County",
+       "page": "areas.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Boathouse with a white metal hip roof and steps down from the walkway to the water",
+       "src": "img/f051-1600.webp",
+       "srcSmall": "img/f051-800.webp",
+       "srcset": "img/f051-800.webp 800w, img/f051-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      },
+      {
+       "id": "areas.putnam",
+       "key": "f035",
+       "label": "Service area photo: Putnam County",
+       "page": "areas.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Elevated boardwalk curving through palmettos and swamp",
+       "src": "img/f035-1600.webp",
+       "srcSmall": "img/f035-800.webp",
+       "srcset": "img/f035-800.webp 800w, img/f035-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faq",
+   "heading": "These are the photos on the FAQ page",
+   "page": "faq.html",
+   "groups": [
+    {
+     "id": "faq.hero",
+     "heading": "FAQ page top photo",
+     "help": "This photo sits in the framed slip at the top of the FAQ page.",
+     "kind": "singles",
+     "page": "faq.html",
+     "slots": [
+      {
+       "id": "faq.hero",
+       "key": "f072",
+       "label": "FAQ page: photo in the framed slip at the top",
+       "page": "faq.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "walk",
+       "alt": "Walkway with rope rail on posts stretching out over gray water",
+       "src": "img/f072-1600.webp",
+       "srcSmall": "img/f072-800.webp",
+       "srcset": "img/f072-800.webp 800w, img/f072-1600.webp 1536w",
+       "w": 1536,
+       "h": 2048
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contact",
+   "heading": "These are the photos on the Contact page",
+   "page": "contact.html",
+   "groups": [
+    {
+     "id": "contact.hero",
+     "heading": "Contact page top photo",
+     "help": "This photo sits in the framed slip at the top of the Contact page.",
+     "kind": "singles",
+     "page": "contact.html",
+     "slots": [
+      {
+       "id": "contact.hero",
+       "key": "f055",
+       "label": "Contact page: photo in the framed slip at the top",
+       "page": "contact.html",
+       "kind": "single",
+       "listId": null,
+       "cat": "covered",
+       "alt": "Covered dock with a dark roof and wood deck over the water on a clear day",
+       "src": "img/f055-1600.webp",
+       "srcSmall": "img/f055-800.webp",
+       "srcset": "img/f055-800.webp 800w, img/f055-1600.webp 946w",
+       "w": 946,
+       "h": 1262
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
